@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 35 |
-| v15.2 | 19 |
-| **Total** | **54** |
+| v15.2 | 20 |
+| **Total** | **55** |
 
-Updated: `2026-12-06T15:07:00Z`  
-Collection cycles: `6`
+Updated: `2026-12-06T15:18:52Z`  
+Collection cycles: `12`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-06T15:18:27Z | v15.2 | rscripts | 283580 | [Free Silent Killer Simulator Script \| Silent Aim, Auto Farm](v15.2/rscripts_free-silent-killer-simulator-script-or-silent-aim-a_dee37f8b1cb09b6e.lua) |
 | 2026-12-06T15:06:36Z | v15.2 | rscripts | 283581 | [Free Football Legends Script \| Unlock All, QB Aimbot,Ballmag](v15.2/rscripts_free-football-legends-script-or-unlock-all-qb-aimbo_f4185968c47329c4.lua) |
 | 2026-12-06T15:03:09Z | v15.2 | rscripts | 9798928 | [Own a Cafe \| Versus Airlines](v15.2/rscripts_own-a-cafe-or-versus-airlines-j4YW_24780975125d0d29.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 2220175 | [041_v152_1cdc317b3af271c9.lua](v15.2/local_041_v152_1cdc317b3af271c9_34b5f35994b2c39c.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `6`
 | 2026-12-06T15:00:03Z | v15.2 | local | 513518 | [049_v152_8eeaf6347c26fd92.lua](v15.2/local_049_v152_8eeaf6347c26fd92_07aab2ed398cd417.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 279929 | [050_v152_98eb26c04cef45a1.lua](v15.2/local_050_v152_98eb26c04cef45a1_3a7f6121ef8713d1.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 1053830 | [051_v152_98eb26c04cef45a1.lua](v15.2/local_051_v152_98eb26c04cef45a1_72e1bd9dd108081b.lua) |
-| 2026-12-06T15:00:03Z | v15.2 | local | 2357560 | [053_v152_ebd81c3b57276826.lua](v15.2/local_053_v152_ebd81c3b57276826_f05fa532a08c57fc.lua) |
