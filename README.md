@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 44 |
-| v15.2 | 26 |
-| **Total** | **70** |
+| v15.2 | 27 |
+| **Total** | **71** |
 
-Updated: `2026-12-06T20:07:06Z`  
+Updated: `2026-12-06T20:10:58Z`  
 Collection cycles: `41`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-06T20:10:31Z | v15.2 | scriptblox | 1878021 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [Anime Champions X [](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_9d893e5be51cca34.lua) |
 | 2026-12-06T20:06:41Z | v15.1 | rscripts | 1640658 | [Voidcxz Hub: Ball Vs Ball Keyless Op Script.](v15.1/rscripts_voidcxz-hub-ball-vs-ball-keyless-op-script-cPG6_80a556ae01449689.lua) |
 | 2026-12-06T19:52:44Z | v15.2 | scriptblox | 510567 | [[OP] PIANO AUTOPLAYER 1500+ SONGS FREE & UNIVERSAL [Script hub]](v15.2/scriptblox_Universal-Script-OP-PIANO-AUTOPLAYER-1500-SONGS-F_c85f7facf0607f56.lua) |
 | 2026-12-06T19:43:45Z | v15.2 | scriptblox | 285342 | [Simple spy v4 remote spy [Universal Script 📌]](v15.2/scriptblox_Universal-Script-Simple-spy-v4-remote-spy-238227_0cf2a36d42b56d08.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `41`
 | 2026-12-06T17:28:31Z | v15.1 | rscripts | 662195 | [Auto Farm・Inf Wheelie・God Mode・Anti-Police・ESP・Anti-AFK・More](v15.1/rscripts_auto-farminf-wheeliegod-modeanti-policeespanti-afkm_0b64f4dd760cbdb4.lua) |
 | 2026-12-06T17:26:59Z | v15.1 | rscripts | 764411 | [Voidcxz Hub: Anime Dice Op Keyless Scripts](v15.1/rscripts_voidcxz-hub-anime-dice-op-keyless-scripts-qvWq_fceb66148692e295.lua) |
 | 2026-12-06T17:25:33Z | v15.1 | rscripts | 684794 | [FREE MASHLE ACADEMY SCRIPT AUTOPARRY, RELIC FARM, INSTA KILL](v15.1/rscripts_free-mashle-academy-script-autoparry-relic-farm-ins_24b5f82e70d9d49d.lua) |
-| 2026-12-06T16:53:57Z | v15.1 | scriptblox | 425765 | [BBC HUB [[UPD 🎂] BloxStrike]](v15.1/scriptblox_ZOMBIES-BloxStrike-BBC-HUB-233932_2ff22bc40d432532.lua) |
