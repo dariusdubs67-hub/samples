@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 43 |
-| v15.2 | 24 |
-| **Total** | **67** |
+| v15.2 | 25 |
+| **Total** | **68** |
 
-Updated: `2026-12-06T19:25:16Z`  
+Updated: `2026-12-06T19:43:57Z`  
 Collection cycles: `41`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-06T19:43:45Z | v15.2 | scriptblox | 285342 | [Simple spy v4 remote spy [Universal Script 📌]](v15.2/scriptblox_Universal-Script-Simple-spy-v4-remote-spy-238227_0cf2a36d42b56d08.lua) |
 | 2026-12-06T19:25:16Z | v15.2 | scriptblox | 2690420 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_342853168357847a.lua) |
 | 2026-12-06T19:22:44Z | v15.1 | rscripts | 2133739 | [Survive Your Ideas \| Onrusha Hub](v15.1/rscripts_survive-your-ideas-or-onrusha-hub-et2V_f133add8475d5bf6.lua) |
 | 2026-12-06T19:17:31Z | v15.1 | scriptblox | 412937 | [Auto Gold Farm, Auto Buy Chests, AFK Farm & FPS Boost [Build A Boat For Treasure](v15.1/scriptblox_Build-A-Boat-For-Treasure-Auto-Gold-Farm-Auto-Buy_df4da50269aba878.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `41`
 | 2026-12-06T16:53:57Z | v15.1 | scriptblox | 425765 | [BBC HUB [[UPD 🎂] BloxStrike]](v15.1/scriptblox_ZOMBIES-BloxStrike-BBC-HUB-233932_2ff22bc40d432532.lua) |
 | 2026-12-06T16:06:06Z | v15.1 | scriptblox | 389648 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.1/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_ad7cea7b709f95cc.lua) |
 | 2026-12-06T15:43:57Z | v15.1 | rscripts | 372271 | [Event Support 🎃\| Auto Chop Sell Boss Dodge Full AutoPlay](v15.1/rscripts_auto-chop-sell-boss-dodge-full-autoplay-FEmt_d1146b0836aed216.lua) |
-| 2026-12-06T15:31:52Z | v15.2 | rscripts | 239767 | [Portal Tower Defense \| KEYLESS](v15.2/rscripts_portal-tower-defense-or-keyless-fIHG_736c085b064f69b3.lua) |
