@@ -6,13 +6,26 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 0 |
-| v15.2 | 0 |
-| **Total** | **0** |
+| v15.1 | 35 |
+| v15.2 | 17 |
+| **Total** | **52** |
 
-Updated: `2026-12-06T14:59:51Z`  
-Collection cycles: `1`
+Updated: `2026-12-06T15:00:03Z`  
+Collection cycles: `0`
 
 ## Latest samples
 
-No samples yet.
+| Added | Version | Source | Size | File |
+| --- | --- | --- | ---: | --- |
+| 2026-12-06T15:00:03Z | v15.2 | local | 2220175 | [041_v152_1cdc317b3af271c9.lua](v15.2/local_041_v152_1cdc317b3af271c9_34b5f35994b2c39c.lua) |
+| 2026-12-06T15:00:03Z | v15.2 | local | 2220177 | [042_v152_1cdc317b3af271c9.lua](v15.2/local_042_v152_1cdc317b3af271c9_618f4aa9c695c55d.lua) |
+| 2026-12-06T15:00:03Z | v15.2 | local | 185739 | [043_v152_27d0f14bd539baf1.lua](v15.2/local_043_v152_27d0f14bd539baf1_47ecd6b5d956120f.lua) |
+| 2026-12-06T15:00:03Z | v15.2 | local | 439881 | [046_v152_5299dab878d233b3.lua](v15.2/local_046_v152_5299dab878d233b3_6554f1ed27a7441c.lua) |
+| 2026-12-06T15:00:03Z | v15.2 | local | 1051960 | [047_v152_59e67b7d11ea2aff.lua](v15.2/local_047_v152_59e67b7d11ea2aff_fde649630bc0ffd6.lua) |
+| 2026-12-06T15:00:03Z | v15.2 | local | 287279 | [048_v152_8c1efa168ec2d7f3.lua](v15.2/local_048_v152_8c1efa168ec2d7f3_138475b493ab976f.lua) |
+| 2026-12-06T15:00:03Z | v15.2 | local | 513518 | [049_v152_8eeaf6347c26fd92.lua](v15.2/local_049_v152_8eeaf6347c26fd92_07aab2ed398cd417.lua) |
+| 2026-12-06T15:00:03Z | v15.2 | local | 279929 | [050_v152_98eb26c04cef45a1.lua](v15.2/local_050_v152_98eb26c04cef45a1_3a7f6121ef8713d1.lua) |
+| 2026-12-06T15:00:03Z | v15.2 | local | 1053830 | [051_v152_98eb26c04cef45a1.lua](v15.2/local_051_v152_98eb26c04cef45a1_72e1bd9dd108081b.lua) |
+| 2026-12-06T15:00:03Z | v15.2 | local | 2357560 | [053_v152_ebd81c3b57276826.lua](v15.2/local_053_v152_ebd81c3b57276826_f05fa532a08c57fc.lua) |
+| 2026-12-06T15:00:03Z | v15.2 | local | 278043 | [054_v152_fc3f487eeb4e79f8.lua](v15.2/local_054_v152_fc3f487eeb4e79f8_8e859f7cbbe2a1f4.lua) |
+| 2026-12-06T15:00:03Z | v15.2 | local | 278045 | [055_v152_fc3f487eeb4e79f8.lua](v15.2/local_055_v152_fc3f487eeb4e79f8_af47cc614d349e10.lua) |
