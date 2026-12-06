@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 36 |
+| v15.1 | 37 |
 | v15.2 | 21 |
-| **Total** | **57** |
+| **Total** | **58** |
 
-Updated: `2026-12-06T15:44:42Z`  
-Collection cycles: `25`
+Updated: `2026-12-06T16:06:11Z`  
+Collection cycles: `36`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-06T16:06:06Z | v15.1 | scriptblox | 389648 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.1/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_ad7cea7b709f95cc.lua) |
 | 2026-12-06T15:43:57Z | v15.1 | rscripts | 372271 | [Event Support 🎃\| Auto Chop Sell Boss Dodge Full AutoPlay](v15.1/rscripts_auto-chop-sell-boss-dodge-full-autoplay-FEmt_d1146b0836aed216.lua) |
 | 2026-12-06T15:31:52Z | v15.2 | rscripts | 239767 | [Portal Tower Defense \| KEYLESS](v15.2/rscripts_portal-tower-defense-or-keyless-fIHG_736c085b064f69b3.lua) |
 | 2026-12-06T15:18:27Z | v15.2 | rscripts | 283580 | [Free Silent Killer Simulator Script \| Silent Aim, Auto Farm](v15.2/rscripts_free-silent-killer-simulator-script-or-silent-aim-a_dee37f8b1cb09b6e.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `25`
 | 2026-12-06T15:00:03Z | v15.2 | local | 439881 | [046_v152_5299dab878d233b3.lua](v15.2/local_046_v152_5299dab878d233b3_6554f1ed27a7441c.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 1051960 | [047_v152_59e67b7d11ea2aff.lua](v15.2/local_047_v152_59e67b7d11ea2aff_fde649630bc0ffd6.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 287279 | [048_v152_8c1efa168ec2d7f3.lua](v15.2/local_048_v152_8c1efa168ec2d7f3_138475b493ab976f.lua) |
-| 2026-12-06T15:00:03Z | v15.2 | local | 513518 | [049_v152_8eeaf6347c26fd92.lua](v15.2/local_049_v152_8eeaf6347c26fd92_07aab2ed398cd417.lua) |
