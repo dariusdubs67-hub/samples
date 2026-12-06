@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 35 |
-| v15.2 | 18 |
-| **Total** | **53** |
+| v15.2 | 19 |
+| **Total** | **54** |
 
-Updated: `2026-12-06T15:03:21Z`  
-Collection cycles: `4`
+Updated: `2026-12-06T15:07:00Z`  
+Collection cycles: `6`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-06T15:06:36Z | v15.2 | rscripts | 283581 | [Free Football Legends Script \| Unlock All, QB Aimbot,Ballmag](v15.2/rscripts_free-football-legends-script-or-unlock-all-qb-aimbo_f4185968c47329c4.lua) |
 | 2026-12-06T15:03:09Z | v15.2 | rscripts | 9798928 | [Own a Cafe \| Versus Airlines](v15.2/rscripts_own-a-cafe-or-versus-airlines-j4YW_24780975125d0d29.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 2220175 | [041_v152_1cdc317b3af271c9.lua](v15.2/local_041_v152_1cdc317b3af271c9_34b5f35994b2c39c.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 2220177 | [042_v152_1cdc317b3af271c9.lua](v15.2/local_042_v152_1cdc317b3af271c9_618f4aa9c695c55d.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `4`
 | 2026-12-06T15:00:03Z | v15.2 | local | 279929 | [050_v152_98eb26c04cef45a1.lua](v15.2/local_050_v152_98eb26c04cef45a1_3a7f6121ef8713d1.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 1053830 | [051_v152_98eb26c04cef45a1.lua](v15.2/local_051_v152_98eb26c04cef45a1_72e1bd9dd108081b.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 2357560 | [053_v152_ebd81c3b57276826.lua](v15.2/local_053_v152_ebd81c3b57276826_f05fa532a08c57fc.lua) |
-| 2026-12-06T15:00:03Z | v15.2 | local | 278043 | [054_v152_fc3f487eeb4e79f8.lua](v15.2/local_054_v152_fc3f487eeb4e79f8_8e859f7cbbe2a1f4.lua) |
