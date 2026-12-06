@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 35 |
+| v15.1 | 36 |
 | v15.2 | 21 |
-| **Total** | **56** |
+| **Total** | **57** |
 
-Updated: `2026-12-06T15:32:07Z`  
-Collection cycles: `19`
+Updated: `2026-12-06T15:44:42Z`  
+Collection cycles: `25`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-06T15:43:57Z | v15.1 | rscripts | 372271 | [Event Support 🎃\| Auto Chop Sell Boss Dodge Full AutoPlay](v15.1/rscripts_auto-chop-sell-boss-dodge-full-autoplay-FEmt_d1146b0836aed216.lua) |
 | 2026-12-06T15:31:52Z | v15.2 | rscripts | 239767 | [Portal Tower Defense \| KEYLESS](v15.2/rscripts_portal-tower-defense-or-keyless-fIHG_736c085b064f69b3.lua) |
 | 2026-12-06T15:18:27Z | v15.2 | rscripts | 283580 | [Free Silent Killer Simulator Script \| Silent Aim, Auto Farm](v15.2/rscripts_free-silent-killer-simulator-script-or-silent-aim-a_dee37f8b1cb09b6e.lua) |
 | 2026-12-06T15:06:36Z | v15.2 | rscripts | 283581 | [Free Football Legends Script \| Unlock All, QB Aimbot,Ballmag](v15.2/rscripts_free-football-legends-script-or-unlock-all-qb-aimbo_f4185968c47329c4.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `19`
 | 2026-12-06T15:00:03Z | v15.2 | local | 1051960 | [047_v152_59e67b7d11ea2aff.lua](v15.2/local_047_v152_59e67b7d11ea2aff_fde649630bc0ffd6.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 287279 | [048_v152_8c1efa168ec2d7f3.lua](v15.2/local_048_v152_8c1efa168ec2d7f3_138475b493ab976f.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 513518 | [049_v152_8eeaf6347c26fd92.lua](v15.2/local_049_v152_8eeaf6347c26fd92_07aab2ed398cd417.lua) |
-| 2026-12-06T15:00:03Z | v15.2 | local | 279929 | [050_v152_98eb26c04cef45a1.lua](v15.2/local_050_v152_98eb26c04cef45a1_3a7f6121ef8713d1.lua) |
