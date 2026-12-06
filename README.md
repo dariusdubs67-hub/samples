@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 38 |
+| v15.1 | 39 |
 | v15.2 | 21 |
-| **Total** | **59** |
+| **Total** | **60** |
 
-Updated: `2026-12-06T16:54:22Z`  
+Updated: `2026-12-06T17:25:59Z`  
 Collection cycles: `39`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-06T17:25:33Z | v15.1 | rscripts | 684794 | [FREE MASHLE ACADEMY SCRIPT AUTOPARRY, RELIC FARM, INSTA KILL](v15.1/rscripts_free-mashle-academy-script-autoparry-relic-farm-ins_24b5f82e70d9d49d.lua) |
 | 2026-12-06T16:53:57Z | v15.1 | scriptblox | 425765 | [BBC HUB [[UPD 🎂] BloxStrike]](v15.1/scriptblox_ZOMBIES-BloxStrike-BBC-HUB-233932_2ff22bc40d432532.lua) |
 | 2026-12-06T16:06:06Z | v15.1 | scriptblox | 389648 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.1/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_ad7cea7b709f95cc.lua) |
 | 2026-12-06T15:43:57Z | v15.1 | rscripts | 372271 | [Event Support 🎃\| Auto Chop Sell Boss Dodge Full AutoPlay](v15.1/rscripts_auto-chop-sell-boss-dodge-full-autoplay-FEmt_d1146b0836aed216.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `39`
 | 2026-12-06T15:00:03Z | v15.2 | local | 2220177 | [042_v152_1cdc317b3af271c9.lua](v15.2/local_042_v152_1cdc317b3af271c9_618f4aa9c695c55d.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 185739 | [043_v152_27d0f14bd539baf1.lua](v15.2/local_043_v152_27d0f14bd539baf1_47ecd6b5d956120f.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 439881 | [046_v152_5299dab878d233b3.lua](v15.2/local_046_v152_5299dab878d233b3_6554f1ed27a7441c.lua) |
-| 2026-12-06T15:00:03Z | v15.2 | local | 1051960 | [047_v152_59e67b7d11ea2aff.lua](v15.2/local_047_v152_59e67b7d11ea2aff_fde649630bc0ffd6.lua) |
