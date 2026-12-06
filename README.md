@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 41 |
-| v15.2 | 21 |
-| **Total** | **62** |
+| v15.2 | 22 |
+| **Total** | **63** |
 
-Updated: `2026-12-06T17:28:38Z`  
-Collection cycles: `39`
+Updated: `2026-12-06T19:00:23Z`  
+Collection cycles: `40`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-06T19:00:04Z | v15.2 | rscripts | 391036 | [350 + GAMES \| INSTA KILL \| AUTO FARM \| AIMBOT \| AUTO PARRY](v15.2/rscripts_350-games-or-insta-kill-or-auto-farm-or-aimbot-or-a_281533c6e10aa575.lua) |
 | 2026-12-06T17:28:31Z | v15.1 | rscripts | 662195 | [Auto Farm・Inf Wheelie・God Mode・Anti-Police・ESP・Anti-AFK・More](v15.1/rscripts_auto-farminf-wheeliegod-modeanti-policeespanti-afkm_0b64f4dd760cbdb4.lua) |
 | 2026-12-06T17:26:59Z | v15.1 | rscripts | 764411 | [Voidcxz Hub: Anime Dice Op Keyless Scripts](v15.1/rscripts_voidcxz-hub-anime-dice-op-keyless-scripts-qvWq_fceb66148692e295.lua) |
 | 2026-12-06T17:25:33Z | v15.1 | rscripts | 684794 | [FREE MASHLE ACADEMY SCRIPT AUTOPARRY, RELIC FARM, INSTA KILL](v15.1/rscripts_free-mashle-academy-script-autoparry-relic-farm-ins_24b5f82e70d9d49d.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `39`
 | 2026-12-06T15:06:36Z | v15.2 | rscripts | 283581 | [Free Football Legends Script \| Unlock All, QB Aimbot,Ballmag](v15.2/rscripts_free-football-legends-script-or-unlock-all-qb-aimbo_f4185968c47329c4.lua) |
 | 2026-12-06T15:03:09Z | v15.2 | rscripts | 9798928 | [Own a Cafe \| Versus Airlines](v15.2/rscripts_own-a-cafe-or-versus-airlines-j4YW_24780975125d0d29.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 2220175 | [041_v152_1cdc317b3af271c9.lua](v15.2/local_041_v152_1cdc317b3af271c9_34b5f35994b2c39c.lua) |
-| 2026-12-06T15:00:03Z | v15.2 | local | 2220177 | [042_v152_1cdc317b3af271c9.lua](v15.2/local_042_v152_1cdc317b3af271c9_618f4aa9c695c55d.lua) |
