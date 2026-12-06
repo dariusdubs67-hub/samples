@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 40 |
+| v15.1 | 41 |
 | v15.2 | 21 |
-| **Total** | **61** |
+| **Total** | **62** |
 
-Updated: `2026-12-06T17:27:22Z`  
+Updated: `2026-12-06T17:28:38Z`  
 Collection cycles: `39`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-06T17:28:31Z | v15.1 | rscripts | 662195 | [Auto Farm・Inf Wheelie・God Mode・Anti-Police・ESP・Anti-AFK・More](v15.1/rscripts_auto-farminf-wheeliegod-modeanti-policeespanti-afkm_0b64f4dd760cbdb4.lua) |
 | 2026-12-06T17:26:59Z | v15.1 | rscripts | 764411 | [Voidcxz Hub: Anime Dice Op Keyless Scripts](v15.1/rscripts_voidcxz-hub-anime-dice-op-keyless-scripts-qvWq_fceb66148692e295.lua) |
 | 2026-12-06T17:25:33Z | v15.1 | rscripts | 684794 | [FREE MASHLE ACADEMY SCRIPT AUTOPARRY, RELIC FARM, INSTA KILL](v15.1/rscripts_free-mashle-academy-script-autoparry-relic-farm-ins_24b5f82e70d9d49d.lua) |
 | 2026-12-06T16:53:57Z | v15.1 | scriptblox | 425765 | [BBC HUB [[UPD 🎂] BloxStrike]](v15.1/scriptblox_ZOMBIES-BloxStrike-BBC-HUB-233932_2ff22bc40d432532.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `39`
 | 2026-12-06T15:03:09Z | v15.2 | rscripts | 9798928 | [Own a Cafe \| Versus Airlines](v15.2/rscripts_own-a-cafe-or-versus-airlines-j4YW_24780975125d0d29.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 2220175 | [041_v152_1cdc317b3af271c9.lua](v15.2/local_041_v152_1cdc317b3af271c9_34b5f35994b2c39c.lua) |
 | 2026-12-06T15:00:03Z | v15.2 | local | 2220177 | [042_v152_1cdc317b3af271c9.lua](v15.2/local_042_v152_1cdc317b3af271c9_618f4aa9c695c55d.lua) |
-| 2026-12-06T15:00:03Z | v15.2 | local | 185739 | [043_v152_27d0f14bd539baf1.lua](v15.2/local_043_v152_27d0f14bd539baf1_47ecd6b5d956120f.lua) |
