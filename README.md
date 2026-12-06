@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 43 |
-| v15.2 | 23 |
-| **Total** | **66** |
+| v15.2 | 24 |
+| **Total** | **67** |
 
-Updated: `2026-12-06T19:23:09Z`  
+Updated: `2026-12-06T19:25:16Z`  
 Collection cycles: `41`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-06T19:25:16Z | v15.2 | scriptblox | 2690420 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_342853168357847a.lua) |
 | 2026-12-06T19:22:44Z | v15.1 | rscripts | 2133739 | [Survive Your Ideas \| Onrusha Hub](v15.1/rscripts_survive-your-ideas-or-onrusha-hub-et2V_f133add8475d5bf6.lua) |
 | 2026-12-06T19:17:31Z | v15.1 | scriptblox | 412937 | [Auto Gold Farm, Auto Buy Chests, AFK Farm & FPS Boost [Build A Boat For Treasure](v15.1/scriptblox_Build-A-Boat-For-Treasure-Auto-Gold-Farm-Auto-Buy_df4da50269aba878.lua) |
 | 2026-12-06T19:08:29Z | v15.2 | scriptblox | 358141 | [[OP]Kaitun \| Auto raid \| Autofarm \| Multihits \| Airfarm \| [Attack on Titan ](v15.2/scriptblox_Attack-on-Titan-Revolution-OPKaitun-or-Auto-raid-_1ea851fad2a87c72.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `41`
 | 2026-12-06T16:06:06Z | v15.1 | scriptblox | 389648 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.1/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_ad7cea7b709f95cc.lua) |
 | 2026-12-06T15:43:57Z | v15.1 | rscripts | 372271 | [Event Support 🎃\| Auto Chop Sell Boss Dodge Full AutoPlay](v15.1/rscripts_auto-chop-sell-boss-dodge-full-autoplay-FEmt_d1146b0836aed216.lua) |
 | 2026-12-06T15:31:52Z | v15.2 | rscripts | 239767 | [Portal Tower Defense \| KEYLESS](v15.2/rscripts_portal-tower-defense-or-keyless-fIHG_736c085b064f69b3.lua) |
-| 2026-12-06T15:18:27Z | v15.2 | rscripts | 283580 | [Free Silent Killer Simulator Script \| Silent Aim, Auto Farm](v15.2/rscripts_free-silent-killer-simulator-script-or-silent-aim-a_dee37f8b1cb09b6e.lua) |
