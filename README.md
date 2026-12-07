@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 44 |
+| v15.1 | 45 |
 | v15.2 | 30 |
-| **Total** | **74** |
+| **Total** | **75** |
 
-Updated: `2026-12-07T01:39:17Z`  
+Updated: `2026-12-07T02:08:23Z`  
 Collection cycles: `44`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-07T02:08:23Z | v15.1 | scriptblox | 339918 | [ftap [Fling Things and People]](v15.1/scriptblox_Fling-Things-and-People-ftap-reach-40-to-1000-stu_215b35b25df74f59.lua) |
 | 2026-12-07T01:39:12Z | v15.2 | rscripts | 1292357 | [MM2 Halloween Auto Farm FAST!](v15.2/rscripts_mm2-halloween-auto-farm-fast-mKQm_7d7beaeb7125c293.lua) |
 | 2026-12-07T00:56:40Z | v15.2 | scriptblox | 497202 | [Auto Parry, Auto Perfect Skill Check, Auto Kill, Aimbot, ESP [🔪 Violence Distric](v15.2/scriptblox_WEEK-4-x-BUTCHER-Violence-District-Auto-Parry-Aut_7ee7603e67277099.lua) |
 | 2026-12-07T00:33:08Z | v15.2 | scriptblox | 1551400 | [Universal Obj to Build converter [Build A Boat For Treasure]](v15.2/scriptblox_Build-A-Boat-For-Treasure-Universal-Obj-to-Build-_9f24f4023a38cc94.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `44`
 | 2026-12-06T19:22:44Z | v15.1 | rscripts | 2133739 | [Survive Your Ideas \| Onrusha Hub](v15.1/rscripts_survive-your-ideas-or-onrusha-hub-et2V_f133add8475d5bf6.lua) |
 | 2026-12-06T19:17:31Z | v15.1 | scriptblox | 412937 | [Auto Gold Farm, Auto Buy Chests, AFK Farm & FPS Boost [Build A Boat For Treasure](v15.1/scriptblox_Build-A-Boat-For-Treasure-Auto-Gold-Farm-Auto-Buy_df4da50269aba878.lua) |
 | 2026-12-06T19:08:29Z | v15.2 | scriptblox | 358141 | [[OP]Kaitun \| Auto raid \| Autofarm \| Multihits \| Airfarm \| [Attack on Titan ](v15.2/scriptblox_Attack-on-Titan-Revolution-OPKaitun-or-Auto-raid-_1ea851fad2a87c72.lua) |
-| 2026-12-06T19:00:04Z | v15.2 | rscripts | 391036 | [350 + GAMES \| INSTA KILL \| AUTO FARM \| AIMBOT \| AUTO PARRY](v15.2/rscripts_350-games-or-insta-kill-or-auto-farm-or-aimbot-or-a_281533c6e10aa575.lua) |
