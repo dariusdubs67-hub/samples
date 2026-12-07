@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 45 |
-| v15.2 | 32 |
-| **Total** | **77** |
+| v15.2 | 33 |
+| **Total** | **78** |
 
-Updated: `2026-12-07T17:15:22Z`  
+Updated: `2026-12-07T19:02:04Z`  
 Collection cycles: `44`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-07T19:01:55Z | v15.2 | scriptblox | 2875296 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_a94189b500087d30.lua) |
 | 2026-12-07T17:15:18Z | v15.2 | scriptblox | 234347 | [Kero Hub \| KEYLESS [[🎉RELEASE] Anime Crossover Defense:RE]](v15.2/scriptblox_RELEASE-Anime-Crossover-DefenseRE-Kero-Hub-or-KEY_58a58041b1bcffc3.lua) |
 | 2026-12-07T02:09:19Z | v15.2 | scriptblox | 3957256 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_467188c4cca42c06.lua) |
 | 2026-12-07T02:08:23Z | v15.1 | scriptblox | 339918 | [ftap [Fling Things and People]](v15.1/scriptblox_Fling-Things-and-People-ftap-reach-40-to-1000-stu_215b35b25df74f59.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `44`
 | 2026-12-06T19:52:44Z | v15.2 | scriptblox | 510567 | [[OP] PIANO AUTOPLAYER 1500+ SONGS FREE & UNIVERSAL [Script hub]](v15.2/scriptblox_Universal-Script-OP-PIANO-AUTOPLAYER-1500-SONGS-F_c85f7facf0607f56.lua) |
 | 2026-12-06T19:43:45Z | v15.2 | scriptblox | 285342 | [Simple spy v4 remote spy [Universal Script 📌]](v15.2/scriptblox_Universal-Script-Simple-spy-v4-remote-spy-238227_0cf2a36d42b56d08.lua) |
 | 2026-12-06T19:25:16Z | v15.2 | scriptblox | 2690420 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_342853168357847a.lua) |
-| 2026-12-06T19:22:44Z | v15.1 | rscripts | 2133739 | [Survive Your Ideas \| Onrusha Hub](v15.1/rscripts_survive-your-ideas-or-onrusha-hub-et2V_f133add8475d5bf6.lua) |
