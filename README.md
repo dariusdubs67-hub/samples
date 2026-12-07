@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 45 |
-| v15.2 | 30 |
-| **Total** | **75** |
+| v15.2 | 31 |
+| **Total** | **76** |
 
-Updated: `2026-12-07T02:08:23Z`  
+Updated: `2026-12-07T02:09:22Z`  
 Collection cycles: `44`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-07T02:09:19Z | v15.2 | scriptblox | 3957256 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_467188c4cca42c06.lua) |
 | 2026-12-07T02:08:23Z | v15.1 | scriptblox | 339918 | [ftap [Fling Things and People]](v15.1/scriptblox_Fling-Things-and-People-ftap-reach-40-to-1000-stu_215b35b25df74f59.lua) |
 | 2026-12-07T01:39:12Z | v15.2 | rscripts | 1292357 | [MM2 Halloween Auto Farm FAST!](v15.2/rscripts_mm2-halloween-auto-farm-fast-mKQm_7d7beaeb7125c293.lua) |
 | 2026-12-07T00:56:40Z | v15.2 | scriptblox | 497202 | [Auto Parry, Auto Perfect Skill Check, Auto Kill, Aimbot, ESP [🔪 Violence Distric](v15.2/scriptblox_WEEK-4-x-BUTCHER-Violence-District-Auto-Parry-Aut_7ee7603e67277099.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `44`
 | 2026-12-06T19:25:16Z | v15.2 | scriptblox | 2690420 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_342853168357847a.lua) |
 | 2026-12-06T19:22:44Z | v15.1 | rscripts | 2133739 | [Survive Your Ideas \| Onrusha Hub](v15.1/rscripts_survive-your-ideas-or-onrusha-hub-et2V_f133add8475d5bf6.lua) |
 | 2026-12-06T19:17:31Z | v15.1 | scriptblox | 412937 | [Auto Gold Farm, Auto Buy Chests, AFK Farm & FPS Boost [Build A Boat For Treasure](v15.1/scriptblox_Build-A-Boat-For-Treasure-Auto-Gold-Farm-Auto-Buy_df4da50269aba878.lua) |
-| 2026-12-06T19:08:29Z | v15.2 | scriptblox | 358141 | [[OP]Kaitun \| Auto raid \| Autofarm \| Multihits \| Airfarm \| [Attack on Titan ](v15.2/scriptblox_Attack-on-Titan-Revolution-OPKaitun-or-Auto-raid-_1ea851fad2a87c72.lua) |
