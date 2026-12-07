@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 45 |
-| v15.2 | 33 |
-| **Total** | **78** |
+| v15.2 | 34 |
+| **Total** | **79** |
 
-Updated: `2026-12-07T19:02:04Z`  
+Updated: `2026-12-07T19:57:54Z`  
 Collection cycles: `44`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-07T19:57:53Z | v15.2 | rscripts | 473881 | [Free Murder Duels Script \| Silent Aim, Wallbang, Autokill](v15.2/rscripts_free-murder-duels-script-or-silent-aim-wallbang-aut_861233fe82e6699b.lua) |
 | 2026-12-07T19:01:55Z | v15.2 | scriptblox | 2875296 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_a94189b500087d30.lua) |
 | 2026-12-07T17:15:18Z | v15.2 | scriptblox | 234347 | [Kero Hub \| KEYLESS [[🎉RELEASE] Anime Crossover Defense:RE]](v15.2/scriptblox_RELEASE-Anime-Crossover-DefenseRE-Kero-Hub-or-KEY_58a58041b1bcffc3.lua) |
 | 2026-12-07T02:09:19Z | v15.2 | scriptblox | 3957256 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_467188c4cca42c06.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `44`
 | 2026-12-06T20:06:41Z | v15.1 | rscripts | 1640658 | [Voidcxz Hub: Ball Vs Ball Keyless Op Script.](v15.1/rscripts_voidcxz-hub-ball-vs-ball-keyless-op-script-cPG6_80a556ae01449689.lua) |
 | 2026-12-06T19:52:44Z | v15.2 | scriptblox | 510567 | [[OP] PIANO AUTOPLAYER 1500+ SONGS FREE & UNIVERSAL [Script hub]](v15.2/scriptblox_Universal-Script-OP-PIANO-AUTOPLAYER-1500-SONGS-F_c85f7facf0607f56.lua) |
 | 2026-12-06T19:43:45Z | v15.2 | scriptblox | 285342 | [Simple spy v4 remote spy [Universal Script 📌]](v15.2/scriptblox_Universal-Script-Simple-spy-v4-remote-spy-238227_0cf2a36d42b56d08.lua) |
-| 2026-12-06T19:25:16Z | v15.2 | scriptblox | 2690420 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_342853168357847a.lua) |
