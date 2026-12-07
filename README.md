@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 47 |
+| v15.1 | 48 |
 | v15.2 | 36 |
-| **Total** | **83** |
+| **Total** | **84** |
 
-Updated: `2026-12-07T21:22:06Z`  
+Updated: `2026-12-07T21:37:36Z`  
 Collection cycles: `45`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-07T21:37:31Z | v15.1 | scriptblox | 284542 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_35de93397716ff69.lua) |
 | 2026-12-07T21:22:02Z | v15.2 | scriptblox | 454009 | [Auto Farm, Auto Perfect Throw, Auto Train, Auto Index & Mor [Throw Food For Anim](v15.2/scriptblox_Throw-Food-For-Animals-Auto-Farm-Auto-Perfect-Thr_0083816e69c63a8e.lua) |
 | 2026-12-07T21:17:27Z | v15.2 | scriptblox | 1751718 | [Ln HUB \| AUTO WAVES - AUTO RAIDS - AUTO MISSION - AUTO SPEAR [Attack on Titan R](v15.2/scriptblox_Attack-on-Titan-Revolution-Ln-HUB-or-AUTO-WAVES-A_c7810869cd7df4da.lua) |
 | 2026-12-07T21:04:16Z | v15.1 | rscripts | 49617 | [HOOD RIVALS MENU \| KEYLESS \| SILENT AIM \| FREE \| INSTANT WIN](v15.1/rscripts_hood-rivals-menu-or-keyless-or-silent-aim-or-free-o_c085df33a309f559.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `45`
 | 2026-12-07T02:08:23Z | v15.1 | scriptblox | 339918 | [ftap [Fling Things and People]](v15.1/scriptblox_Fling-Things-and-People-ftap-reach-40-to-1000-stu_215b35b25df74f59.lua) |
 | 2026-12-07T01:39:12Z | v15.2 | rscripts | 1292357 | [MM2 Halloween Auto Farm FAST!](v15.2/rscripts_mm2-halloween-auto-farm-fast-mKQm_7d7beaeb7125c293.lua) |
 | 2026-12-07T00:56:40Z | v15.2 | scriptblox | 497202 | [Auto Parry, Auto Perfect Skill Check, Auto Kill, Aimbot, ESP [🔪 Violence Distric](v15.2/scriptblox_WEEK-4-x-BUTCHER-Violence-District-Auto-Parry-Aut_7ee7603e67277099.lua) |
-| 2026-12-07T00:33:08Z | v15.2 | scriptblox | 1551400 | [Universal Obj to Build converter [Build A Boat For Treasure]](v15.2/scriptblox_Build-A-Boat-For-Treasure-Universal-Obj-to-Build-_9f24f4023a38cc94.lua) |
