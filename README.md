@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 48 |
+| v15.1 | 49 |
 | v15.2 | 39 |
-| **Total** | **87** |
+| **Total** | **88** |
 
-Updated: `2026-12-09T21:18:37Z`  
+Updated: `2026-12-09T23:33:02Z`  
 Collection cycles: `46`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-09T23:31:30Z | v15.1 | scriptblox | 507903 | [SakataHack -  Free, Keyless Skin Changers, works after FoW [[UPD 🎂] BloxStrike]](v15.1/scriptblox_UPDATE_-BloxStrike-SakataH_k-Free-Keyless-226551_b74a481c31660688.lua) |
 | 2026-12-09T21:18:35Z | v15.2 | rscripts | 258508 | [Zentynal Hub - Kill Aura, Auto Guard, Flight, No Clip](v15.2/rscripts_zentynal-hub-kill-aura-auto-guard-flight-no-clip-QM_f182ec916c4dc245.lua) |
 | 2026-12-09T21:16:54Z | v15.2 | rscripts | 235609 | [8-Bit Tower Defense Script \| KEYLESS](v15.2/rscripts_8-bit-tower-defense-script-or-keyless-DW8z_b50c13038ae0b441.lua) |
 | 2026-12-07T21:48:17Z | v15.2 | scriptblox | 433791 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.2/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_d3bc0466835d9086.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `46`
 | 2026-12-07T19:57:53Z | v15.2 | rscripts | 473881 | [Free Murder Duels Script \| Silent Aim, Wallbang, Autokill](v15.2/rscripts_free-murder-duels-script-or-silent-aim-wallbang-aut_861233fe82e6699b.lua) |
 | 2026-12-07T19:01:55Z | v15.2 | scriptblox | 2875296 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_a94189b500087d30.lua) |
 | 2026-12-07T17:15:18Z | v15.2 | scriptblox | 234347 | [Kero Hub \| KEYLESS [[🎉RELEASE] Anime Crossover Defense:RE]](v15.2/scriptblox_RELEASE-Anime-Crossover-DefenseRE-Kero-Hub-or-KEY_58a58041b1bcffc3.lua) |
-| 2026-12-07T02:09:19Z | v15.2 | scriptblox | 3957256 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_467188c4cca42c06.lua) |
