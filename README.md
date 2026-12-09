@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 48 |
-| v15.2 | 38 |
-| **Total** | **86** |
+| v15.2 | 39 |
+| **Total** | **87** |
 
-Updated: `2026-12-09T21:17:10Z`  
+Updated: `2026-12-09T21:18:37Z`  
 Collection cycles: `46`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-09T21:18:35Z | v15.2 | rscripts | 258508 | [Zentynal Hub - Kill Aura, Auto Guard, Flight, No Clip](v15.2/rscripts_zentynal-hub-kill-aura-auto-guard-flight-no-clip-QM_f182ec916c4dc245.lua) |
 | 2026-12-09T21:16:54Z | v15.2 | rscripts | 235609 | [8-Bit Tower Defense Script \| KEYLESS](v15.2/rscripts_8-bit-tower-defense-script-or-keyless-DW8z_b50c13038ae0b441.lua) |
 | 2026-12-07T21:48:17Z | v15.2 | scriptblox | 433791 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.2/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_d3bc0466835d9086.lua) |
 | 2026-12-07T21:37:31Z | v15.1 | scriptblox | 284542 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_35de93397716ff69.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `46`
 | 2026-12-07T19:01:55Z | v15.2 | scriptblox | 2875296 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_a94189b500087d30.lua) |
 | 2026-12-07T17:15:18Z | v15.2 | scriptblox | 234347 | [Kero Hub \| KEYLESS [[🎉RELEASE] Anime Crossover Defense:RE]](v15.2/scriptblox_RELEASE-Anime-Crossover-DefenseRE-Kero-Hub-or-KEY_58a58041b1bcffc3.lua) |
 | 2026-12-07T02:09:19Z | v15.2 | scriptblox | 3957256 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_467188c4cca42c06.lua) |
-| 2026-12-07T02:08:23Z | v15.1 | scriptblox | 339918 | [ftap [Fling Things and People]](v15.1/scriptblox_Fling-Things-and-People-ftap-reach-40-to-1000-stu_215b35b25df74f59.lua) |
