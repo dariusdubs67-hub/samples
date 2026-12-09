@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 48 |
-| v15.2 | 37 |
-| **Total** | **85** |
+| v15.2 | 38 |
+| **Total** | **86** |
 
-Updated: `2026-12-07T21:48:18Z`  
+Updated: `2026-12-09T21:17:10Z`  
 Collection cycles: `46`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-09T21:16:54Z | v15.2 | rscripts | 235609 | [8-Bit Tower Defense Script \| KEYLESS](v15.2/rscripts_8-bit-tower-defense-script-or-keyless-DW8z_b50c13038ae0b441.lua) |
 | 2026-12-07T21:48:17Z | v15.2 | scriptblox | 433791 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.2/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_d3bc0466835d9086.lua) |
 | 2026-12-07T21:37:31Z | v15.1 | scriptblox | 284542 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_35de93397716ff69.lua) |
 | 2026-12-07T21:22:02Z | v15.2 | scriptblox | 454009 | [Auto Farm, Auto Perfect Throw, Auto Train, Auto Index & Mor [Throw Food For Anim](v15.2/scriptblox_Throw-Food-For-Animals-Auto-Farm-Auto-Perfect-Thr_0083816e69c63a8e.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `46`
 | 2026-12-07T17:15:18Z | v15.2 | scriptblox | 234347 | [Kero Hub \| KEYLESS [[🎉RELEASE] Anime Crossover Defense:RE]](v15.2/scriptblox_RELEASE-Anime-Crossover-DefenseRE-Kero-Hub-or-KEY_58a58041b1bcffc3.lua) |
 | 2026-12-07T02:09:19Z | v15.2 | scriptblox | 3957256 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_467188c4cca42c06.lua) |
 | 2026-12-07T02:08:23Z | v15.1 | scriptblox | 339918 | [ftap [Fling Things and People]](v15.1/scriptblox_Fling-Things-and-People-ftap-reach-40-to-1000-stu_215b35b25df74f59.lua) |
-| 2026-12-07T01:39:12Z | v15.2 | rscripts | 1292357 | [MM2 Halloween Auto Farm FAST!](v15.2/rscripts_mm2-halloween-auto-farm-fast-mKQm_7d7beaeb7125c293.lua) |
