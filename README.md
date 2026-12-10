@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 53 |
-| v15.2 | 47 |
-| **Total** | **100** |
+| v15.2 | 48 |
+| **Total** | **101** |
 
-Updated: `2026-12-10T13:10:57Z`  
-Collection cycles: `55`
+Updated: `2026-12-10T15:43:12Z`  
+Collection cycles: `57`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-10T15:43:08Z | v15.2 | scriptblox | 245389 | [Kero Hub \| KEYLESS [☣️AREA 51 \| Retro Tower Defense]](v15.2/scriptblox_AREA-51-or-Retro-Tower-Defense-Kero-Hub-or-KEYLES_929d8c758d5a3332.lua) |
 | 2026-12-10T13:10:55Z | v15.2 | rscripts | 238258 | [Anime Crossover:RE \| KEYLESS](v15.2/rscripts_anime-crossoverre-or-keyless-U09W_c333ec82c64baaac.lua) |
 | 2026-12-10T12:27:19Z | v15.1 | scriptblox | 1904910 | [Best script [Hamster Village🐹]](v15.1/scriptblox_Hamster-Village-HamsterVillage-231157_2ce3eb9d62727fbd.lua) |
 | 2026-12-10T09:43:27Z | v15.1 | scriptblox | 411905 | [Auto Roll \| Auto Farm \| Auto Tower \| Auto Rebirth and more [[🎉UPD] Anime Dice](v15.1/scriptblox_Anime-Dice-Auto-Roll-or-Auto-Farm-or-Auto-Tower-o_05cf64acc1883804.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `55`
 | 2026-12-10T04:50:25Z | v15.2 | rscripts | 478990 | [Auto Gatling \| Xeno Mode \| Adaptive Settings \| 2+ support](v15.2/rscripts_auto-gatling-or-xeno-mode-or-adaptive-settings-or-2_91807e81f15e6027.lua) |
 | 2026-12-10T03:36:50Z | v15.2 | scriptblox | 3990878 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_f53f496f715249eb.lua) |
 | 2026-12-10T02:48:07Z | v15.1 | scriptblox | 49522 | [KDv3 [[🎃] KNIFE DUELS]](v15.1/scriptblox_BRIDGE-KNIFE-DUELS-Shrak_s-228433_68eca11ca8a12551.lua) |
-| 2026-12-10T01:31:15Z | v15.2 | scriptblox | 648770 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.2/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_2488e0b1a4535e6b.lua) |
