@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 51 |
-| v15.2 | 45 |
-| **Total** | **96** |
+| v15.2 | 46 |
+| **Total** | **97** |
 
-Updated: `2026-12-10T08:51:25Z`  
-Collection cycles: `52`
+Updated: `2026-12-10T09:41:47Z`  
+Collection cycles: `53`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-10T09:41:29Z | v15.2 | scriptblox | 2978697 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_16165c2837d54c9e.lua) |
 | 2026-12-10T08:50:21Z | v15.2 | scriptblox | 1979821 | [Ln HUB \| AUTO FISH - AUTO CORPSE PART - AUTO FOLK SAFE +MORE [bridger: WESTERN ](v15.2/scriptblox_bridger-WESTERN-UPD-Ln-HUB-or-AUTO-FISH-AUTO-CORP_480df3233a785a5a.lua) |
 | 2026-12-10T06:33:48Z | v15.2 | scriptblox | 1908066 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [Anime Champions X [](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_e2adfe22aed9567c.lua) |
 | 2026-12-10T05:21:02Z | v15.2 | scriptblox | 365171 | [JUJUTSU SHENANIGANS \| SOLO HUB \| Auto Parry \| Combat \| QTE \| [Script hub]](v15.2/scriptblox_Universal-Script-JUJUTSU-SHENANIGANS-or-SOLO-HUB-_e868f4ec303be47e.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `52`
 | 2026-12-09T23:31:30Z | v15.1 | scriptblox | 507903 | [SakataHack -  Free, Keyless Skin Changers, works after FoW [[UPD 🎂] BloxStrike]](v15.1/scriptblox_UPDATE_-BloxStrike-SakataH_k-Free-Keyless-226551_b74a481c31660688.lua) |
 | 2026-12-09T21:18:35Z | v15.2 | rscripts | 258508 | [Zentynal Hub - Kill Aura, Auto Guard, Flight, No Clip](v15.2/rscripts_zentynal-hub-kill-aura-auto-guard-flight-no-clip-QM_f182ec916c4dc245.lua) |
 | 2026-12-09T21:16:54Z | v15.2 | rscripts | 235609 | [8-Bit Tower Defense Script \| KEYLESS](v15.2/rscripts_8-bit-tower-defense-script-or-keyless-DW8z_b50c13038ae0b441.lua) |
-| 2026-12-07T21:48:17Z | v15.2 | scriptblox | 433791 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.2/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_d3bc0466835d9086.lua) |
