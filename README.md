@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 53 |
-| v15.2 | 46 |
-| **Total** | **99** |
+| v15.2 | 47 |
+| **Total** | **100** |
 
-Updated: `2026-12-10T12:27:24Z`  
+Updated: `2026-12-10T13:10:57Z`  
 Collection cycles: `55`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-10T13:10:55Z | v15.2 | rscripts | 238258 | [Anime Crossover:RE \| KEYLESS](v15.2/rscripts_anime-crossoverre-or-keyless-U09W_c333ec82c64baaac.lua) |
 | 2026-12-10T12:27:19Z | v15.1 | scriptblox | 1904910 | [Best script [Hamster Village🐹]](v15.1/scriptblox_Hamster-Village-HamsterVillage-231157_2ce3eb9d62727fbd.lua) |
 | 2026-12-10T09:43:27Z | v15.1 | scriptblox | 411905 | [Auto Roll \| Auto Farm \| Auto Tower \| Auto Rebirth and more [[🎉UPD] Anime Dice](v15.1/scriptblox_Anime-Dice-Auto-Roll-or-Auto-Farm-or-Auto-Tower-o_05cf64acc1883804.lua) |
 | 2026-12-10T09:41:29Z | v15.2 | scriptblox | 2978697 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_16165c2837d54c9e.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `55`
 | 2026-12-10T03:36:50Z | v15.2 | scriptblox | 3990878 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_f53f496f715249eb.lua) |
 | 2026-12-10T02:48:07Z | v15.1 | scriptblox | 49522 | [KDv3 [[🎃] KNIFE DUELS]](v15.1/scriptblox_BRIDGE-KNIFE-DUELS-Shrak_s-228433_68eca11ca8a12551.lua) |
 | 2026-12-10T01:31:15Z | v15.2 | scriptblox | 648770 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.2/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_2488e0b1a4535e6b.lua) |
-| 2026-12-09T23:31:30Z | v15.1 | scriptblox | 507903 | [SakataHack -  Free, Keyless Skin Changers, works after FoW [[UPD 🎂] BloxStrike]](v15.1/scriptblox_UPDATE_-BloxStrike-SakataH_k-Free-Keyless-226551_b74a481c31660688.lua) |
