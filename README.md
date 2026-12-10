@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 53 |
+| v15.1 | 54 |
 | v15.2 | 48 |
-| **Total** | **101** |
+| **Total** | **102** |
 
-Updated: `2026-12-10T15:43:12Z`  
-Collection cycles: `57`
+Updated: `2026-12-10T18:07:48Z`  
+Collection cycles: `59`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-10T18:07:41Z | v15.1 | scriptblox | 368882 | [Auto Loot, Auto Kill, Player ESP, Loot ESP & Infinite Stamin [👁️Steal Or Die [BI](v15.1/scriptblox_Steal-Or-Die-MIMIC-Auto-Loot-Auto-Kill-Player-ESP_327062c1cfbf612e.lua) |
 | 2026-12-10T15:43:08Z | v15.2 | scriptblox | 245389 | [Kero Hub \| KEYLESS [☣️AREA 51 \| Retro Tower Defense]](v15.2/scriptblox_AREA-51-or-Retro-Tower-Defense-Kero-Hub-or-KEYLES_929d8c758d5a3332.lua) |
 | 2026-12-10T13:10:55Z | v15.2 | rscripts | 238258 | [Anime Crossover:RE \| KEYLESS](v15.2/rscripts_anime-crossoverre-or-keyless-U09W_c333ec82c64baaac.lua) |
 | 2026-12-10T12:27:19Z | v15.1 | scriptblox | 1904910 | [Best script [Hamster Village🐹]](v15.1/scriptblox_Hamster-Village-HamsterVillage-231157_2ce3eb9d62727fbd.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `57`
 | 2026-12-10T05:08:57Z | v15.1 | scriptblox | 755280 | [Auto Farm, Auto Tap, Auto Hatch, Auto Rebirth, Auto Craft [[PLUS DAYS] Tap Simul](v15.1/scriptblox_Tap-Simulator-REBORN-Auto-Farm-Auto-Tap-Auto-Hatc_24dd1c75709db405.lua) |
 | 2026-12-10T04:50:25Z | v15.2 | rscripts | 478990 | [Auto Gatling \| Xeno Mode \| Adaptive Settings \| 2+ support](v15.2/rscripts_auto-gatling-or-xeno-mode-or-adaptive-settings-or-2_91807e81f15e6027.lua) |
 | 2026-12-10T03:36:50Z | v15.2 | scriptblox | 3990878 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_f53f496f715249eb.lua) |
-| 2026-12-10T02:48:07Z | v15.1 | scriptblox | 49522 | [KDv3 [[🎃] KNIFE DUELS]](v15.1/scriptblox_BRIDGE-KNIFE-DUELS-Shrak_s-228433_68eca11ca8a12551.lua) |
