@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 50 |
+| v15.1 | 51 |
 | v15.2 | 42 |
-| **Total** | **92** |
+| **Total** | **93** |
 
-Updated: `2026-12-10T04:50:25Z`  
+Updated: `2026-12-10T05:09:06Z`  
 Collection cycles: `50`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-10T05:08:57Z | v15.1 | scriptblox | 755280 | [Auto Farm, Auto Tap, Auto Hatch, Auto Rebirth, Auto Craft [[PLUS DAYS] Tap Simul](v15.1/scriptblox_Tap-Simulator-REBORN-Auto-Farm-Auto-Tap-Auto-Hatc_24dd1c75709db405.lua) |
 | 2026-12-10T04:50:25Z | v15.2 | rscripts | 478990 | [Auto Gatling \| Xeno Mode \| Adaptive Settings \| 2+ support](v15.2/rscripts_auto-gatling-or-xeno-mode-or-adaptive-settings-or-2_91807e81f15e6027.lua) |
 | 2026-12-10T03:36:50Z | v15.2 | scriptblox | 3990878 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_f53f496f715249eb.lua) |
 | 2026-12-10T02:48:07Z | v15.1 | scriptblox | 49522 | [KDv3 [[🎃] KNIFE DUELS]](v15.1/scriptblox_BRIDGE-KNIFE-DUELS-Shrak_s-228433_68eca11ca8a12551.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `50`
 | 2026-12-07T21:37:31Z | v15.1 | scriptblox | 284542 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_35de93397716ff69.lua) |
 | 2026-12-07T21:22:02Z | v15.2 | scriptblox | 454009 | [Auto Farm, Auto Perfect Throw, Auto Train, Auto Index & Mor [Throw Food For Anim](v15.2/scriptblox_Throw-Food-For-Animals-Auto-Farm-Auto-Perfect-Thr_0083816e69c63a8e.lua) |
 | 2026-12-07T21:17:27Z | v15.2 | scriptblox | 1751718 | [Ln HUB \| AUTO WAVES - AUTO RAIDS - AUTO MISSION - AUTO SPEAR [Attack on Titan R](v15.2/scriptblox_Attack-on-Titan-Revolution-Ln-HUB-or-AUTO-WAVES-A_c7810869cd7df4da.lua) |
-| 2026-12-07T21:04:16Z | v15.1 | rscripts | 49617 | [HOOD RIVALS MENU \| KEYLESS \| SILENT AIM \| FREE \| INSTANT WIN](v15.1/rscripts_hood-rivals-menu-or-keyless-or-silent-aim-or-free-o_c085df33a309f559.lua) |
