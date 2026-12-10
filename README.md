@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 51 |
-| v15.2 | 43 |
-| **Total** | **94** |
+| v15.2 | 44 |
+| **Total** | **95** |
 
-Updated: `2026-12-10T05:21:50Z`  
-Collection cycles: `50`
+Updated: `2026-12-10T06:33:53Z`  
+Collection cycles: `51`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-10T06:33:48Z | v15.2 | scriptblox | 1908066 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [Anime Champions X [](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_e2adfe22aed9567c.lua) |
 | 2026-12-10T05:21:02Z | v15.2 | scriptblox | 365171 | [JUJUTSU SHENANIGANS \| SOLO HUB \| Auto Parry \| Combat \| QTE \| [Script hub]](v15.2/scriptblox_Universal-Script-JUJUTSU-SHENANIGANS-or-SOLO-HUB-_e868f4ec303be47e.lua) |
 | 2026-12-10T05:08:57Z | v15.1 | scriptblox | 755280 | [Auto Farm, Auto Tap, Auto Hatch, Auto Rebirth, Auto Craft [[PLUS DAYS] Tap Simul](v15.1/scriptblox_Tap-Simulator-REBORN-Auto-Farm-Auto-Tap-Auto-Hatc_24dd1c75709db405.lua) |
 | 2026-12-10T04:50:25Z | v15.2 | rscripts | 478990 | [Auto Gatling \| Xeno Mode \| Adaptive Settings \| 2+ support](v15.2/rscripts_auto-gatling-or-xeno-mode-or-adaptive-settings-or-2_91807e81f15e6027.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `50`
 | 2026-12-09T21:16:54Z | v15.2 | rscripts | 235609 | [8-Bit Tower Defense Script \| KEYLESS](v15.2/rscripts_8-bit-tower-defense-script-or-keyless-DW8z_b50c13038ae0b441.lua) |
 | 2026-12-07T21:48:17Z | v15.2 | scriptblox | 433791 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.2/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_d3bc0466835d9086.lua) |
 | 2026-12-07T21:37:31Z | v15.1 | scriptblox | 284542 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_35de93397716ff69.lua) |
-| 2026-12-07T21:22:02Z | v15.2 | scriptblox | 454009 | [Auto Farm, Auto Perfect Throw, Auto Train, Auto Index & Mor [Throw Food For Anim](v15.2/scriptblox_Throw-Food-For-Animals-Auto-Farm-Auto-Perfect-Thr_0083816e69c63a8e.lua) |
