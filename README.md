@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 56 |
-| v15.2 | 49 |
-| **Total** | **105** |
+| v15.2 | 50 |
+| **Total** | **106** |
 
-Updated: `2026-12-11T21:27:29Z`  
+Updated: `2026-12-11T21:51:45Z`  
 Collection cycles: `105`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-11T21:51:43Z | v15.2 | scriptblox | 1878624 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [Anime Champions X [](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_dc3f5de2cd1fade5.lua) |
 | 2026-12-11T21:27:23Z | v15.1 | rscripts | 135247 | [Best Westbound Script [ Mobile Support ] \| Veneno Hub](v15.1/rscripts_best-westbound-script-mobile-support-or-veneno-hub-_d85e1b8ad7ff587a.lua) |
 | 2026-12-11T19:46:07Z | v15.2 | scriptblox | 1260396 | [Ln HUB \| SILENT - RAGE - AIMBOT - ESP - SKIN CHANGER + MORE [[UPD 🎂] BloxStrike](v15.2/scriptblox_UPD-BloxStrike-Ln-HUB-or-SILENT-RAGE-AIMBOT-ESP-S_bc3fda3ea55da069.lua) |
 | 2026-12-11T18:50:22Z | v15.1 | scriptblox | 284590 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_c6ff87e9276cc02b.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `105`
 | 2026-12-10T09:41:29Z | v15.2 | scriptblox | 2978697 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_16165c2837d54c9e.lua) |
 | 2026-12-10T08:50:21Z | v15.2 | scriptblox | 1979821 | [Ln HUB \| AUTO FISH - AUTO CORPSE PART - AUTO FOLK SAFE +MORE [bridger: WESTERN ](v15.2/scriptblox_bridger-WESTERN-UPD-Ln-HUB-or-AUTO-FISH-AUTO-CORP_480df3233a785a5a.lua) |
 | 2026-12-10T06:33:48Z | v15.2 | scriptblox | 1908066 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [Anime Champions X [](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_e2adfe22aed9567c.lua) |
-| 2026-12-10T05:21:02Z | v15.2 | scriptblox | 365171 | [JUJUTSU SHENANIGANS \| SOLO HUB \| Auto Parry \| Combat \| QTE \| [Script hub]](v15.2/scriptblox_Universal-Script-JUJUTSU-SHENANIGANS-or-SOLO-HUB-_e868f4ec303be47e.lua) |
