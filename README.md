@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 55 |
-| v15.2 | 48 |
-| **Total** | **103** |
+| v15.2 | 49 |
+| **Total** | **104** |
 
-Updated: `2026-12-11T18:50:33Z`  
-Collection cycles: `102`
+Updated: `2026-12-11T19:46:08Z`  
+Collection cycles: `104`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-11T19:46:07Z | v15.2 | scriptblox | 1260396 | [Ln HUB \| SILENT - RAGE - AIMBOT - ESP - SKIN CHANGER + MORE [[UPD 🎂] BloxStrike](v15.2/scriptblox_UPD-BloxStrike-Ln-HUB-or-SILENT-RAGE-AIMBOT-ESP-S_bc3fda3ea55da069.lua) |
 | 2026-12-11T18:50:22Z | v15.1 | scriptblox | 284590 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_c6ff87e9276cc02b.lua) |
 | 2026-12-10T18:07:41Z | v15.1 | scriptblox | 368882 | [Auto Loot, Auto Kill, Player ESP, Loot ESP & Infinite Stamin [👁️Steal Or Die [BI](v15.1/scriptblox_Steal-Or-Die-MIMIC-Auto-Loot-Auto-Kill-Player-ESP_327062c1cfbf612e.lua) |
 | 2026-12-10T15:43:08Z | v15.2 | scriptblox | 245389 | [Kero Hub \| KEYLESS [☣️AREA 51 \| Retro Tower Defense]](v15.2/scriptblox_AREA-51-or-Retro-Tower-Defense-Kero-Hub-or-KEYLES_929d8c758d5a3332.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `102`
 | 2026-12-10T06:33:48Z | v15.2 | scriptblox | 1908066 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [Anime Champions X [](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_e2adfe22aed9567c.lua) |
 | 2026-12-10T05:21:02Z | v15.2 | scriptblox | 365171 | [JUJUTSU SHENANIGANS \| SOLO HUB \| Auto Parry \| Combat \| QTE \| [Script hub]](v15.2/scriptblox_Universal-Script-JUJUTSU-SHENANIGANS-or-SOLO-HUB-_e868f4ec303be47e.lua) |
 | 2026-12-10T05:08:57Z | v15.1 | scriptblox | 755280 | [Auto Farm, Auto Tap, Auto Hatch, Auto Rebirth, Auto Craft [[PLUS DAYS] Tap Simul](v15.1/scriptblox_Tap-Simulator-REBORN-Auto-Farm-Auto-Tap-Auto-Hatc_24dd1c75709db405.lua) |
-| 2026-12-10T04:50:25Z | v15.2 | rscripts | 478990 | [Auto Gatling \| Xeno Mode \| Adaptive Settings \| 2+ support](v15.2/rscripts_auto-gatling-or-xeno-mode-or-adaptive-settings-or-2_91807e81f15e6027.lua) |
