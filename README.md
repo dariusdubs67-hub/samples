@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 56 |
-| v15.2 | 56 |
-| **Total** | **112** |
+| v15.2 | 57 |
+| **Total** | **113** |
 
-Updated: `2026-12-13T17:00:54Z`  
+Updated: `2026-12-13T18:01:44Z`  
 Collection cycles: `114`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-13T18:01:36Z | v15.2 | scriptblox | 309075 | [Moon [Arsenal]](v15.2/scriptblox_Arsenal-Moon-1_2aaa662af207c096.lua) |
 | 2026-12-13T17:00:53Z | v15.2 | rscripts | 557037 | [[OP] 1700+ SONGS PIANO AUTOPLAYER FREE & UNIVERSAL](v15.2/rscripts_op-piano-autoplayer-1500-songs-free-and-universal-Z_d03d106c03f56a60.lua) |
 | 2026-12-13T16:56:28Z | v15.2 | rscripts | 1230764 | [Best Anti hit And KeyLess](v15.2/rscripts_best-anti-hit-and-keyless-Sf8E_6f023aef244549dc.lua) |
 | 2026-12-13T16:44:32Z | v15.2 | scriptblox | 240125 | [Kero Hub \| KEYLESS [Aether Tower Defense [RAID UPDATE]]](v15.2/scriptblox_Aether-Tower-Defense-RAID-UPDATE-Kero-Hub-or-KEYL_c27479a1bf841462.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `114`
 | 2026-12-11T19:46:07Z | v15.2 | scriptblox | 1260396 | [Ln HUB \| SILENT - RAGE - AIMBOT - ESP - SKIN CHANGER + MORE [[UPD 🎂] BloxStrike](v15.2/scriptblox_UPD-BloxStrike-Ln-HUB-or-SILENT-RAGE-AIMBOT-ESP-S_bc3fda3ea55da069.lua) |
 | 2026-12-11T18:50:22Z | v15.1 | scriptblox | 284590 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_c6ff87e9276cc02b.lua) |
 | 2026-12-10T18:07:41Z | v15.1 | scriptblox | 368882 | [Auto Loot, Auto Kill, Player ESP, Loot ESP & Infinite Stamin [👁️Steal Or Die [BI](v15.1/scriptblox_Steal-Or-Die-MIMIC-Auto-Loot-Auto-Kill-Player-ESP_327062c1cfbf612e.lua) |
-| 2026-12-10T15:43:08Z | v15.2 | scriptblox | 245389 | [Kero Hub \| KEYLESS [☣️AREA 51 \| Retro Tower Defense]](v15.2/scriptblox_AREA-51-or-Retro-Tower-Defense-Kero-Hub-or-KEYLES_929d8c758d5a3332.lua) |
