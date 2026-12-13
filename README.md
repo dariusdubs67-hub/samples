@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 56 |
-| v15.2 | 59 |
-| **Total** | **115** |
+| v15.2 | 60 |
+| **Total** | **116** |
 
-Updated: `2026-12-13T20:45:19Z`  
-Collection cycles: `126`
+Updated: `2026-12-13T21:38:11Z`  
+Collection cycles: `129`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-13T21:37:59Z | v15.2 | scriptblox | 3799360 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_b1b1aaa70dd990da.lua) |
 | 2026-12-13T20:45:08Z | v15.2 | scriptblox | 1865085 | [Ln HUB \| AUTO SKILLS - AUTO PLAY - AUTO DODGE + MORE! [Jujutsu Shenanigans]](v15.2/scriptblox_Jujutsu-Shenanigans-Ln-HUB-or-AUTO-SKILLS-AUTO-PL_568c60257345ec4c.lua) |
 | 2026-12-13T18:29:26Z | v15.2 | scriptblox | 4151251 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_e8bc3cfec265f5fe.lua) |
 | 2026-12-13T18:01:36Z | v15.2 | scriptblox | 309075 | [Moon [Arsenal]](v15.2/scriptblox_Arsenal-Moon-1_2aaa662af207c096.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `126`
 | 2026-12-11T22:03:26Z | v15.2 | scriptblox | 3000465 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_4450bf7219029249.lua) |
 | 2026-12-11T21:51:43Z | v15.2 | scriptblox | 1878624 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [Anime Champions X [](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_dc3f5de2cd1fade5.lua) |
 | 2026-12-11T21:27:23Z | v15.1 | rscripts | 135247 | [Best Westbound Script [ Mobile Support ] \| Veneno Hub](v15.1/rscripts_best-westbound-script-mobile-support-or-veneno-hub-_d85e1b8ad7ff587a.lua) |
-| 2026-12-11T19:46:07Z | v15.2 | scriptblox | 1260396 | [Ln HUB \| SILENT - RAGE - AIMBOT - ESP - SKIN CHANGER + MORE [[UPD 🎂] BloxStrike](v15.2/scriptblox_UPD-BloxStrike-Ln-HUB-or-SILENT-RAGE-AIMBOT-ESP-S_bc3fda3ea55da069.lua) |
