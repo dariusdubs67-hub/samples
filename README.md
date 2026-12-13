@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 56 |
-| v15.2 | 54 |
-| **Total** | **110** |
+| v15.2 | 55 |
+| **Total** | **111** |
 
-Updated: `2026-12-13T16:44:54Z`  
+Updated: `2026-12-13T16:56:33Z`  
 Collection cycles: `114`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-13T16:56:28Z | v15.2 | rscripts | 1230764 | [Best Anti hit And KeyLess](v15.2/rscripts_best-anti-hit-and-keyless-Sf8E_6f023aef244549dc.lua) |
 | 2026-12-13T16:44:32Z | v15.2 | scriptblox | 240125 | [Kero Hub \| KEYLESS [Aether Tower Defense [RAID UPDATE]]](v15.2/scriptblox_Aether-Tower-Defense-RAID-UPDATE-Kero-Hub-or-KEYL_c27479a1bf841462.lua) |
 | 2026-12-12T14:00:13Z | v15.2 | scriptblox | 2050710 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [Anime Champions X [](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_ca2929748e3e407b.lua) |
 | 2026-12-12T13:06:19Z | v15.2 | scriptblox | 553290 | [Kero Hub \| KEYLESS [Tower Heroes [UPD] 🎄]](v15.2/scriptblox_Tower-Heroes-UPD-Kero-Hub-or-KEYLESS-239579_6693482a7900dcde.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `114`
 | 2026-12-10T18:07:41Z | v15.1 | scriptblox | 368882 | [Auto Loot, Auto Kill, Player ESP, Loot ESP & Infinite Stamin [👁️Steal Or Die [BI](v15.1/scriptblox_Steal-Or-Die-MIMIC-Auto-Loot-Auto-Kill-Player-ESP_327062c1cfbf612e.lua) |
 | 2026-12-10T15:43:08Z | v15.2 | scriptblox | 245389 | [Kero Hub \| KEYLESS [☣️AREA 51 \| Retro Tower Defense]](v15.2/scriptblox_AREA-51-or-Retro-Tower-Defense-Kero-Hub-or-KEYLES_929d8c758d5a3332.lua) |
 | 2026-12-10T13:10:55Z | v15.2 | rscripts | 238258 | [Anime Crossover:RE \| KEYLESS](v15.2/rscripts_anime-crossoverre-or-keyless-U09W_c333ec82c64baaac.lua) |
-| 2026-12-10T12:27:19Z | v15.1 | scriptblox | 1904910 | [Best script [Hamster Village🐹]](v15.1/scriptblox_Hamster-Village-HamsterVillage-231157_2ce3eb9d62727fbd.lua) |
