@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 57 |
-| v15.2 | 65 |
-| **Total** | **122** |
+| v15.2 | 66 |
+| **Total** | **123** |
 
-Updated: `2026-12-16T01:24:20Z`  
-Collection cycles: `455`
+Updated: `2026-12-16T03:45:03Z`  
+Collection cycles: `457`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-16T03:44:40Z | v15.2 | scriptblox | 4193005 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_2a707747a2bd18d3.lua) |
 | 2026-12-16T01:24:11Z | v15.1 | scriptblox | 284789 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_88dce3121059ef27.lua) |
 | 2026-12-15T22:56:02Z | v15.2 | rscripts | 1418136 | [Best auto quirk, spawner and KeyLess ](v15.2/rscripts_best-auto-quirk-spawner-and-keyless-8cql_3dda2e3a5af9d03c.lua) |
 | 2026-12-14T22:09:30Z | v15.2 | scriptblox | 4067472 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_2829f5f1d86c0c2e.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `455`
 | 2026-12-13T18:29:26Z | v15.2 | scriptblox | 4151251 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_e8bc3cfec265f5fe.lua) |
 | 2026-12-13T18:01:36Z | v15.2 | scriptblox | 309075 | [Moon [Arsenal]](v15.2/scriptblox_Arsenal-Moon-1_2aaa662af207c096.lua) |
 | 2026-12-13T17:00:53Z | v15.2 | rscripts | 557037 | [[OP] 1700+ SONGS PIANO AUTOPLAYER FREE & UNIVERSAL](v15.2/rscripts_op-piano-autoplayer-1500-songs-free-and-universal-Z_d03d106c03f56a60.lua) |
-| 2026-12-13T16:56:28Z | v15.2 | rscripts | 1230764 | [Best Anti hit And KeyLess](v15.2/rscripts_best-anti-hit-and-keyless-Sf8E_6f023aef244549dc.lua) |
