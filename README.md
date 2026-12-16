@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 57 |
-| v15.2 | 66 |
-| **Total** | **123** |
+| v15.2 | 67 |
+| **Total** | **124** |
 
-Updated: `2026-12-16T03:45:03Z`  
-Collection cycles: `457`
+Updated: `2026-12-16T06:02:37Z`  
+Collection cycles: `459`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-16T06:02:37Z | v15.2 | rscripts | 1433716 | [Best Anti hit And KeyLess](v15.2/rscripts_best-anti-hit-and-keyless-Sf8E_2d2b28c5e4a71c1a.lua) |
 | 2026-12-16T03:44:40Z | v15.2 | scriptblox | 4193005 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_2a707747a2bd18d3.lua) |
 | 2026-12-16T01:24:11Z | v15.1 | scriptblox | 284789 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_88dce3121059ef27.lua) |
 | 2026-12-15T22:56:02Z | v15.2 | rscripts | 1418136 | [Best auto quirk, spawner and KeyLess ](v15.2/rscripts_best-auto-quirk-spawner-and-keyless-8cql_3dda2e3a5af9d03c.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `457`
 | 2026-12-13T20:45:08Z | v15.2 | scriptblox | 1865085 | [Ln HUB \| AUTO SKILLS - AUTO PLAY - AUTO DODGE + MORE! [Jujutsu Shenanigans]](v15.2/scriptblox_Jujutsu-Shenanigans-Ln-HUB-or-AUTO-SKILLS-AUTO-PL_568c60257345ec4c.lua) |
 | 2026-12-13T18:29:26Z | v15.2 | scriptblox | 4151251 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_e8bc3cfec265f5fe.lua) |
 | 2026-12-13T18:01:36Z | v15.2 | scriptblox | 309075 | [Moon [Arsenal]](v15.2/scriptblox_Arsenal-Moon-1_2aaa662af207c096.lua) |
-| 2026-12-13T17:00:53Z | v15.2 | rscripts | 557037 | [[OP] 1700+ SONGS PIANO AUTOPLAYER FREE & UNIVERSAL](v15.2/rscripts_op-piano-autoplayer-1500-songs-free-and-universal-Z_d03d106c03f56a60.lua) |
