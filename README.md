@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 57 |
+| v15.1 | 58 |
 | v15.2 | 67 |
-| **Total** | **124** |
+| **Total** | **125** |
 
-Updated: `2026-12-17T12:29:49Z`  
-Collection cycles: `493`
+Updated: `2026-12-17T16:08:20Z`  
+Collection cycles: `498`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-17T16:08:19Z | v15.1 | rscripts | 284819 | [UNIVERSAL SCRIPT V5](v15.1/rscripts_universal-script-v5-6k3e_e723f582e58848eb.lua) |
 | 2026-12-16T06:02:37Z | v15.2 | rscripts | 1433716 | [Best Anti hit And KeyLess](v15.2/rscripts_best-anti-hit-and-keyless-Sf8E_2d2b28c5e4a71c1a.lua) |
 | 2026-12-16T03:44:40Z | v15.2 | scriptblox | 4193005 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_2a707747a2bd18d3.lua) |
 | 2026-12-16T01:24:11Z | v15.1 | scriptblox | 284789 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_88dce3121059ef27.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `493`
 | 2026-12-13T21:42:23Z | v15.2 | scriptblox | 2986848 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_3cf6c29fd19de255.lua) |
 | 2026-12-13T20:45:08Z | v15.2 | scriptblox | 1865085 | [Ln HUB \| AUTO SKILLS - AUTO PLAY - AUTO DODGE + MORE! [Jujutsu Shenanigans]](v15.2/scriptblox_Jujutsu-Shenanigans-Ln-HUB-or-AUTO-SKILLS-AUTO-PL_568c60257345ec4c.lua) |
 | 2026-12-13T18:29:26Z | v15.2 | scriptblox | 4151251 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [Vox Seas [Update 0.](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_e8bc3cfec265f5fe.lua) |
-| 2026-12-13T18:01:36Z | v15.2 | scriptblox | 309075 | [Moon [Arsenal]](v15.2/scriptblox_Arsenal-Moon-1_2aaa662af207c096.lua) |
