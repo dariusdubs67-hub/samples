@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 58 |
-| v15.2 | 68 |
-| **Total** | **126** |
+| v15.2 | 69 |
+| **Total** | **127** |
 
-Updated: `2026-12-18T06:56:52Z`  
-Collection cycles: `526`
+Updated: `2026-12-18T08:45:40Z`  
+Collection cycles: `528`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-18T08:45:36Z | v15.2 | rscripts | 286110 | [UNIVERSAL SCRIPT V5](v15.2/rscripts_universal-script-v5-6k3e_e3faf7db4bde32d1.lua) |
 | 2026-12-18T06:56:10Z | v15.2 | scriptblox | 1432298 | [Ln HUB \| SILENT - RAGE - AIMBOT - ESP - SKIN CHANGER + MORE [[🎂] BloxStrike]](v15.2/scriptblox_UPD-BloxStrike-Ln-HUB-or-SILENT-RAGE-AIMBOT-ESP-S_bef55dcf9b7d00fd.lua) |
 | 2026-12-17T16:08:19Z | v15.1 | rscripts | 284819 | [UNIVERSAL SCRIPT V5](v15.1/rscripts_universal-script-v5-6k3e_e723f582e58848eb.lua) |
 | 2026-12-16T06:02:37Z | v15.2 | rscripts | 1433716 | [Best Anti hit And KeyLess](v15.2/rscripts_best-anti-hit-and-keyless-Sf8E_2d2b28c5e4a71c1a.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `526`
 | 2026-12-14T02:59:12Z | v15.2 | scriptblox | 1783724 | [Ln HUB \| AUTO WAVES - AUTO RAIDS - AUTO MISSION - AUTO SPEAR [Attack on Titan R](v15.2/scriptblox_Attack-on-Titan-Revolution-Ln-HUB-or-AUTO-WAVES-A_85f9dd443c3c885d.lua) |
 | 2026-12-13T22:42:58Z | v15.2 | rscripts | 1187811 | [Best Anti hit And KeyLess](v15.2/rscripts_best-anti-hit-and-keyless-Sf8E_7986592c7e113d9a.lua) |
 | 2026-12-13T21:42:23Z | v15.2 | scriptblox | 2986848 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_3cf6c29fd19de255.lua) |
-| 2026-12-13T20:45:08Z | v15.2 | scriptblox | 1865085 | [Ln HUB \| AUTO SKILLS - AUTO PLAY - AUTO DODGE + MORE! [Jujutsu Shenanigans]](v15.2/scriptblox_Jujutsu-Shenanigans-Ln-HUB-or-AUTO-SKILLS-AUTO-PL_568c60257345ec4c.lua) |
