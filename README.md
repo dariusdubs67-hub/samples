@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 58 |
-| v15.2 | 72 |
-| **Total** | **130** |
+| v15.2 | 73 |
+| **Total** | **131** |
 
-Updated: `2026-12-19T04:35:36Z`  
-Collection cycles: `536`
+Updated: `2026-12-19T16:53:05Z`  
+Collection cycles: `549`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-19T16:52:57Z | v15.2 | scriptblox | 695166 | [NessHub TK [[🎉UPD] Anime Dice]](v15.2/scriptblox_Anime-Dice-NessHub-233700_1590d0c0ba9785e3.lua) |
 | 2026-12-19T04:35:34Z | v15.2 | scriptblox | 2165180 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [[🎄] Anime Champions](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_98303fb57a42de89.lua) |
 | 2026-12-19T02:25:34Z | v15.2 | scriptblox | 727641 | [NessHub TK [[🎉UPD] Anime Dice]](v15.2/scriptblox_Anime-Dice-NessHub-233700_17af68947cc7796f.lua) |
 | 2026-12-19T01:27:49Z | v15.2 | scriptblox | 4041928 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO_3da8d1faaad2308f.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `536`
 | 2026-12-16T01:24:11Z | v15.1 | scriptblox | 284789 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_88dce3121059ef27.lua) |
 | 2026-12-15T22:56:02Z | v15.2 | rscripts | 1418136 | [Best auto quirk, spawner and KeyLess ](v15.2/rscripts_best-auto-quirk-spawner-and-keyless-8cql_3dda2e3a5af9d03c.lua) |
 | 2026-12-14T22:09:30Z | v15.2 | scriptblox | 4067472 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_2829f5f1d86c0c2e.lua) |
-| 2026-12-14T21:35:42Z | v15.2 | scriptblox | 1271833 | [Ln HUB \| AUTO WORLD BOSS - AUTO STORY - AUTO RAID+ SKIP ANIM [Anime Pixel Legen](v15.2/scriptblox_UPD3-Anime-Pixel-Legends-Ln-HUB-or-AUTO-WORLD-BOS_37e79ccd2c9876f7.lua) |
