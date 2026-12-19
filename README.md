@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 58 |
-| v15.2 | 71 |
-| **Total** | **129** |
+| v15.2 | 72 |
+| **Total** | **130** |
 
-Updated: `2026-12-19T02:25:34Z`  
-Collection cycles: `534`
+Updated: `2026-12-19T04:35:36Z`  
+Collection cycles: `536`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-19T04:35:34Z | v15.2 | scriptblox | 2165180 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [[🎄] Anime Champions](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_98303fb57a42de89.lua) |
 | 2026-12-19T02:25:34Z | v15.2 | scriptblox | 727641 | [NessHub TK [[🎉UPD] Anime Dice]](v15.2/scriptblox_Anime-Dice-NessHub-233700_17af68947cc7796f.lua) |
 | 2026-12-19T01:27:49Z | v15.2 | scriptblox | 4041928 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO_3da8d1faaad2308f.lua) |
 | 2026-12-18T08:45:36Z | v15.2 | rscripts | 286110 | [UNIVERSAL SCRIPT V5](v15.2/rscripts_universal-script-v5-6k3e_e3faf7db4bde32d1.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `534`
 | 2026-12-15T22:56:02Z | v15.2 | rscripts | 1418136 | [Best auto quirk, spawner and KeyLess ](v15.2/rscripts_best-auto-quirk-spawner-and-keyless-8cql_3dda2e3a5af9d03c.lua) |
 | 2026-12-14T22:09:30Z | v15.2 | scriptblox | 4067472 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_2829f5f1d86c0c2e.lua) |
 | 2026-12-14T21:35:42Z | v15.2 | scriptblox | 1271833 | [Ln HUB \| AUTO WORLD BOSS - AUTO STORY - AUTO RAID+ SKIP ANIM [Anime Pixel Legen](v15.2/scriptblox_UPD3-Anime-Pixel-Legends-Ln-HUB-or-AUTO-WORLD-BOS_37e79ccd2c9876f7.lua) |
-| 2026-12-14T02:59:12Z | v15.2 | scriptblox | 1783724 | [Ln HUB \| AUTO WAVES - AUTO RAIDS - AUTO MISSION - AUTO SPEAR [Attack on Titan R](v15.2/scriptblox_Attack-on-Titan-Revolution-Ln-HUB-or-AUTO-WAVES-A_85f9dd443c3c885d.lua) |
