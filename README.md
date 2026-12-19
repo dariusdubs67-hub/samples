@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 58 |
-| v15.2 | 69 |
-| **Total** | **127** |
+| v15.2 | 70 |
+| **Total** | **128** |
 
-Updated: `2026-12-18T08:45:40Z`  
-Collection cycles: `528`
+Updated: `2026-12-19T01:27:50Z`  
+Collection cycles: `534`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-19T01:27:49Z | v15.2 | scriptblox | 4041928 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO_3da8d1faaad2308f.lua) |
 | 2026-12-18T08:45:36Z | v15.2 | rscripts | 286110 | [UNIVERSAL SCRIPT V5](v15.2/rscripts_universal-script-v5-6k3e_e3faf7db4bde32d1.lua) |
 | 2026-12-18T06:56:10Z | v15.2 | scriptblox | 1432298 | [Ln HUB \| SILENT - RAGE - AIMBOT - ESP - SKIN CHANGER + MORE [[🎂] BloxStrike]](v15.2/scriptblox_UPD-BloxStrike-Ln-HUB-or-SILENT-RAGE-AIMBOT-ESP-S_bef55dcf9b7d00fd.lua) |
 | 2026-12-17T16:08:19Z | v15.1 | rscripts | 284819 | [UNIVERSAL SCRIPT V5](v15.1/rscripts_universal-script-v5-6k3e_e723f582e58848eb.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `528`
 | 2026-12-14T21:35:42Z | v15.2 | scriptblox | 1271833 | [Ln HUB \| AUTO WORLD BOSS - AUTO STORY - AUTO RAID+ SKIP ANIM [Anime Pixel Legen](v15.2/scriptblox_UPD3-Anime-Pixel-Legends-Ln-HUB-or-AUTO-WORLD-BOS_37e79ccd2c9876f7.lua) |
 | 2026-12-14T02:59:12Z | v15.2 | scriptblox | 1783724 | [Ln HUB \| AUTO WAVES - AUTO RAIDS - AUTO MISSION - AUTO SPEAR [Attack on Titan R](v15.2/scriptblox_Attack-on-Titan-Revolution-Ln-HUB-or-AUTO-WAVES-A_85f9dd443c3c885d.lua) |
 | 2026-12-13T22:42:58Z | v15.2 | rscripts | 1187811 | [Best Anti hit And KeyLess](v15.2/rscripts_best-anti-hit-and-keyless-Sf8E_7986592c7e113d9a.lua) |
-| 2026-12-13T21:42:23Z | v15.2 | scriptblox | 2986848 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO HAMON - AUTO BOUNTY [[UPD 1.5] STAND OUT](v15.2/scriptblox_UPD-15-STAND-OUT-Ln-HUB-or-AUTO-RAID-AUTO-QUEST-A_3cf6c29fd19de255.lua) |
