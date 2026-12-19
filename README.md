@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 58 |
+| v15.1 | 59 |
 | v15.2 | 73 |
-| **Total** | **131** |
+| **Total** | **132** |
 
-Updated: `2026-12-19T16:53:05Z`  
-Collection cycles: `549`
+Updated: `2026-12-19T18:42:14Z`  
+Collection cycles: `551`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-19T18:41:57Z | v15.1 | scriptblox | 282199 | [asta auto play [💣 Time Bomb]](v15.1/scriptblox_Time-Bomb-asta-auto-play-240507_a9cd1928758a2e28.lua) |
 | 2026-12-19T16:52:57Z | v15.2 | scriptblox | 695166 | [NessHub TK [[🎉UPD] Anime Dice]](v15.2/scriptblox_Anime-Dice-NessHub-233700_1590d0c0ba9785e3.lua) |
 | 2026-12-19T04:35:34Z | v15.2 | scriptblox | 2165180 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [[🎄] Anime Champions](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_98303fb57a42de89.lua) |
 | 2026-12-19T02:25:34Z | v15.2 | scriptblox | 727641 | [NessHub TK [[🎉UPD] Anime Dice]](v15.2/scriptblox_Anime-Dice-NessHub-233700_17af68947cc7796f.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `549`
 | 2026-12-16T03:44:40Z | v15.2 | scriptblox | 4193005 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_2a707747a2bd18d3.lua) |
 | 2026-12-16T01:24:11Z | v15.1 | scriptblox | 284789 | [UNIVERSAL SCRIPT V5 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-UNIVERSAL-SCRIPT-V5-236289_88dce3121059ef27.lua) |
 | 2026-12-15T22:56:02Z | v15.2 | rscripts | 1418136 | [Best auto quirk, spawner and KeyLess ](v15.2/rscripts_best-auto-quirk-spawner-and-keyless-8cql_3dda2e3a5af9d03c.lua) |
-| 2026-12-14T22:09:30Z | v15.2 | scriptblox | 4067472 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO-_2829f5f1d86c0c2e.lua) |
