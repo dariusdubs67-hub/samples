@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 59 |
-| v15.2 | 76 |
-| **Total** | **135** |
+| v15.2 | 77 |
+| **Total** | **136** |
 
-Updated: `2026-12-20T04:17:40Z`  
-Collection cycles: `557`
+Updated: `2026-12-20T06:37:11Z`  
+Collection cycles: `559`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-20T06:37:03Z | v15.2 | scriptblox | 1324918 | [Ln HUB \| AUTO WORLD BOSS - AUTO STORY - AUTO RAID+ SKIP ANIM [Anime Pixel Legen](v15.2/scriptblox_UPD3-Anime-Pixel-Legends-Ln-HUB-or-AUTO-WORLD-BOS_bcddfbc71c18b403.lua) |
 | 2026-12-20T04:17:38Z | v15.2 | scriptblox | 2181535 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_6d6287ee76098d41.lua) |
 | 2026-12-20T03:02:14Z | v15.2 | rscripts | 242715 | [Candy Kingdom Defense Script \| KEYLESS](v15.2/rscripts_candy-kingdom-defense-script-or-keyless-s6HW_92cffb9888edb0dc.lua) |
 | 2026-12-19T18:43:10Z | v15.2 | scriptblox | 2039275 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [RELEASE](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_03d179d4b10d03f8.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `557`
 | 2026-12-18T08:45:36Z | v15.2 | rscripts | 286110 | [UNIVERSAL SCRIPT V5](v15.2/rscripts_universal-script-v5-6k3e_e3faf7db4bde32d1.lua) |
 | 2026-12-18T06:56:10Z | v15.2 | scriptblox | 1432298 | [Ln HUB \| SILENT - RAGE - AIMBOT - ESP - SKIN CHANGER + MORE [[🎂] BloxStrike]](v15.2/scriptblox_UPD-BloxStrike-Ln-HUB-or-SILENT-RAGE-AIMBOT-ESP-S_bef55dcf9b7d00fd.lua) |
 | 2026-12-17T16:08:19Z | v15.1 | rscripts | 284819 | [UNIVERSAL SCRIPT V5](v15.1/rscripts_universal-script-v5-6k3e_e723f582e58848eb.lua) |
-| 2026-12-16T06:02:37Z | v15.2 | rscripts | 1433716 | [Best Anti hit And KeyLess](v15.2/rscripts_best-anti-hit-and-keyless-Sf8E_2d2b28c5e4a71c1a.lua) |
