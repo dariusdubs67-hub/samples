@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 59 |
-| v15.2 | 78 |
-| **Total** | **137** |
+| v15.2 | 79 |
+| **Total** | **138** |
 
-Updated: `2026-12-20T08:36:46Z`  
-Collection cycles: `561`
+Updated: `2026-12-20T08:50:45Z`  
+Collection cycles: `562`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-20T08:50:45Z | v15.2 | scriptblox | 2300482 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_0286abd51e687573.lua) |
 | 2026-12-20T08:36:41Z | v15.2 | scriptblox | 2259175 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_0caf490043efb9f1.lua) |
 | 2026-12-20T06:37:03Z | v15.2 | scriptblox | 1324918 | [Ln HUB \| AUTO WORLD BOSS - AUTO STORY - AUTO RAID+ SKIP ANIM [Anime Pixel Legen](v15.2/scriptblox_UPD3-Anime-Pixel-Legends-Ln-HUB-or-AUTO-WORLD-BOS_bcddfbc71c18b403.lua) |
 | 2026-12-20T04:17:38Z | v15.2 | scriptblox | 2181535 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_6d6287ee76098d41.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `561`
 | 2026-12-19T02:25:34Z | v15.2 | scriptblox | 727641 | [NessHub TK [[🎉UPD] Anime Dice]](v15.2/scriptblox_Anime-Dice-NessHub-233700_17af68947cc7796f.lua) |
 | 2026-12-19T01:27:49Z | v15.2 | scriptblox | 4041928 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO_3da8d1faaad2308f.lua) |
 | 2026-12-18T08:45:36Z | v15.2 | rscripts | 286110 | [UNIVERSAL SCRIPT V5](v15.2/rscripts_universal-script-v5-6k3e_e3faf7db4bde32d1.lua) |
-| 2026-12-18T06:56:10Z | v15.2 | scriptblox | 1432298 | [Ln HUB \| SILENT - RAGE - AIMBOT - ESP - SKIN CHANGER + MORE [[🎂] BloxStrike]](v15.2/scriptblox_UPD-BloxStrike-Ln-HUB-or-SILENT-RAGE-AIMBOT-ESP-S_bef55dcf9b7d00fd.lua) |
