@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 59 |
-| v15.2 | 80 |
-| **Total** | **139** |
+| v15.2 | 81 |
+| **Total** | **140** |
 
-Updated: `2026-12-20T15:02:46Z`  
+Updated: `2026-12-20T15:13:20Z`  
 Collection cycles: `566`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-20T15:13:18Z | v15.2 | rscripts | 243899 | [Toilet Master Tower Defense \| KEYLESS](v15.2/rscripts_toilet-master-tower-defense-or-keyless-OVRr_a339f57027d34c64.lua) |
 | 2026-12-20T15:02:46Z | v15.2 | scriptblox | 702171 | [NessHub TK [[🎉UPD] Anime Dice]](v15.2/scriptblox_Anime-Dice-NessHub-233700_67cfe89794081e7e.lua) |
 | 2026-12-20T08:50:45Z | v15.2 | scriptblox | 2300482 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_0286abd51e687573.lua) |
 | 2026-12-20T08:36:41Z | v15.2 | scriptblox | 2259175 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_0caf490043efb9f1.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `566`
 | 2026-12-19T16:52:57Z | v15.2 | scriptblox | 695166 | [NessHub TK [[🎉UPD] Anime Dice]](v15.2/scriptblox_Anime-Dice-NessHub-233700_1590d0c0ba9785e3.lua) |
 | 2026-12-19T04:35:34Z | v15.2 | scriptblox | 2165180 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [[🎄] Anime Champions](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_98303fb57a42de89.lua) |
 | 2026-12-19T02:25:34Z | v15.2 | scriptblox | 727641 | [NessHub TK [[🎉UPD] Anime Dice]](v15.2/scriptblox_Anime-Dice-NessHub-233700_17af68947cc7796f.lua) |
-| 2026-12-19T01:27:49Z | v15.2 | scriptblox | 4041928 | [Ln HUB \| AUTO SEA BEAST - AUTO BOSS - AUTO FARM - TREASURE [[Update 1⚡] Vox Sea](v15.2/scriptblox_Vox-Seas-Ln-HUB-or-AUTO-SEA-BEAST-AUTO-BOSS-AUTO_3da8d1faaad2308f.lua) |
