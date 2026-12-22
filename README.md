@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 59 |
-| v15.2 | 87 |
-| **Total** | **146** |
+| v15.2 | 88 |
+| **Total** | **147** |
 
-Updated: `2026-12-22T13:32:13Z`  
+Updated: `2026-12-22T13:33:28Z`  
 Collection cycles: `589`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-22T13:33:27Z | v15.2 | scriptblox | 666258 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.2/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_b3924ff72c9f1763.lua) |
 | 2026-12-22T13:31:43Z | v15.2 | scriptblox | 369839 | [[OP]Kaitun \| Auto raid \| Autofarm \| Multihits \| Airfarm \| [Attack on Titan ](v15.2/scriptblox_Attack-on-Titan-Revolution-OPKaitun-or-Auto-raid_28d2f90549c97480.lua) |
 | 2026-12-22T00:24:35Z | v15.2 | scriptblox | 2411529 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_6a5aaae8f5de8b47.lua) |
 | 2026-12-21T20:48:06Z | v15.2 | scriptblox | 308835 | [AUTO INF MINEWEEPER SOLVER [INFINITE MINESWEEPER]](v15.2/scriptblox_INFINITE-MINESWEEPER-AUTO-INF-MINEWEEPER-SOLVER-2_7ec6528caa988a58.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `589`
 | 2026-12-20T08:50:45Z | v15.2 | scriptblox | 2300482 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_0286abd51e687573.lua) |
 | 2026-12-20T08:36:41Z | v15.2 | scriptblox | 2259175 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_0caf490043efb9f1.lua) |
 | 2026-12-20T06:37:03Z | v15.2 | scriptblox | 1324918 | [Ln HUB \| AUTO WORLD BOSS - AUTO STORY - AUTO RAID+ SKIP ANIM [Anime Pixel Legen](v15.2/scriptblox_UPD3-Anime-Pixel-Legends-Ln-HUB-or-AUTO-WORLD-BOS_bcddfbc71c18b403.lua) |
-| 2026-12-20T04:17:38Z | v15.2 | scriptblox | 2181535 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_6d6287ee76098d41.lua) |
