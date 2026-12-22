@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 59 |
-| v15.2 | 95 |
-| **Total** | **154** |
+| v15.2 | 96 |
+| **Total** | **155** |
 
-Updated: `2026-12-22T20:39:51Z`  
-Collection cycles: `593`
+Updated: `2026-12-22T22:20:13Z`  
+Collection cycles: `594`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-22T22:19:39Z | v15.2 | scriptblox | 359276 | [[OP]Kaitun \| Auto raid \| Autofarm \| Multihits \| Airfarm \| [Attack on Titan ](v15.2/scriptblox_Attack-on-Titan-Revolution-OPKaitun-or-Auto-raid_05bca605cca941b1.lua) |
 | 2026-12-22T20:39:50Z | v15.2 | scriptblox | 3593181 | [Astra [Bee Swarm Simulator]](v15.2/scriptblox_Bee-Swarm-Simulator-Astra-243406_c6c4d55eb4b6c89e.lua) |
 | 2026-12-22T20:13:10Z | v15.2 | rscripts | 10322499 | [Tap Simulator REBORN \| Versus Airlines](v15.2/rscripts_tap-simulator-reborn-or-versus-airlines-LqJD_0479a986c7f42aa3.lua) |
 | 2026-12-22T18:14:42Z | v15.2 | scriptblox | 3527216 | [Astra [Bee Swarm Simulator]](v15.2/scriptblox_Bee-Swarm-Simulator-Astra-243406_bf37d187a6bc487e.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `593`
 | 2026-12-22T13:31:43Z | v15.2 | scriptblox | 369839 | [[OP]Kaitun \| Auto raid \| Autofarm \| Multihits \| Airfarm \| [Attack on Titan ](v15.2/scriptblox_Attack-on-Titan-Revolution-OPKaitun-or-Auto-raid_28d2f90549c97480.lua) |
 | 2026-12-22T00:24:35Z | v15.2 | scriptblox | 2411529 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_6a5aaae8f5de8b47.lua) |
 | 2026-12-21T20:48:06Z | v15.2 | scriptblox | 308835 | [AUTO INF MINEWEEPER SOLVER [INFINITE MINESWEEPER]](v15.2/scriptblox_INFINITE-MINESWEEPER-AUTO-INF-MINEWEEPER-SOLVER-2_7ec6528caa988a58.lua) |
-| 2026-12-21T15:45:26Z | v15.2 | scriptblox | 2235320 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [[UPD 2] Anime Champ](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_6bc223730bf32c77.lua) |
