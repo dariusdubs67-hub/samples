@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 59 |
-| v15.2 | 93 |
-| **Total** | **152** |
+| v15.2 | 94 |
+| **Total** | **153** |
 
-Updated: `2026-12-22T18:14:45Z`  
+Updated: `2026-12-22T20:13:10Z`  
 Collection cycles: `593`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-22T20:13:10Z | v15.2 | rscripts | 10322499 | [Tap Simulator REBORN \| Versus Airlines](v15.2/rscripts_tap-simulator-reborn-or-versus-airlines-LqJD_0479a986c7f42aa3.lua) |
 | 2026-12-22T18:14:42Z | v15.2 | scriptblox | 3527216 | [Astra [Bee Swarm Simulator]](v15.2/scriptblox_Bee-Swarm-Simulator-Astra-243406_bf37d187a6bc487e.lua) |
 | 2026-12-22T17:35:55Z | v15.2 | rscripts | 10368085 | [Unbox a Factory \| Versus Airlines](v15.2/rscripts_unbox-a-factory-or-versus-airlines-gZTy_35073ac445920d3e.lua) |
 | 2026-12-22T17:02:29Z | v15.2 | scriptblox | 7805954 | [SKIN CHANGER [[❄️ ] Prime Dash]](v15.2/scriptblox_Prime-Dash-SKIN-CHANGER-243855_22b252f243538941.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `593`
 | 2026-12-21T20:48:06Z | v15.2 | scriptblox | 308835 | [AUTO INF MINEWEEPER SOLVER [INFINITE MINESWEEPER]](v15.2/scriptblox_INFINITE-MINESWEEPER-AUTO-INF-MINEWEEPER-SOLVER-2_7ec6528caa988a58.lua) |
 | 2026-12-21T15:45:26Z | v15.2 | scriptblox | 2235320 | [Ln HUB \| AUTO RAID - AUTO QUEST - AUTO FARM - AUTO UPGRADE [[UPD 2] Anime Champ](v15.2/scriptblox_Anime-Champions-X-NEW-Ln-HUB-or-AUTO-RAID-AUTO-QU_6bc223730bf32c77.lua) |
 | 2026-12-20T23:52:57Z | v15.2 | scriptblox | 2370679 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_f0d3ee1309fb81c0.lua) |
-| 2026-12-20T21:46:16Z | v15.2 | scriptblox | 2354421 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_52304fa14d1c3911.lua) |
