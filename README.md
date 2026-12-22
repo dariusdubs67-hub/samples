@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 59 |
-| v15.2 | 88 |
-| **Total** | **147** |
+| v15.2 | 89 |
+| **Total** | **148** |
 
-Updated: `2026-12-22T13:33:28Z`  
-Collection cycles: `589`
+Updated: `2026-12-22T14:35:09Z`  
+Collection cycles: `592`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-22T14:35:02Z | v15.2 | scriptblox | 2844318 | [vaporscripts.xyz keyless Silent Aim, Skinchanger much more [[🏆] RIVALS]](v15.2/scriptblox_RIVALS-VAPOR-no-key-SCRIPT-236630_bb4502d73765675d.lua) |
 | 2026-12-22T13:33:27Z | v15.2 | scriptblox | 666258 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.2/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_b3924ff72c9f1763.lua) |
 | 2026-12-22T13:31:43Z | v15.2 | scriptblox | 369839 | [[OP]Kaitun \| Auto raid \| Autofarm \| Multihits \| Airfarm \| [Attack on Titan ](v15.2/scriptblox_Attack-on-Titan-Revolution-OPKaitun-or-Auto-raid_28d2f90549c97480.lua) |
 | 2026-12-22T00:24:35Z | v15.2 | scriptblox | 2411529 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_6a5aaae8f5de8b47.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `589`
 | 2026-12-20T15:02:46Z | v15.2 | scriptblox | 702171 | [NessHub TK [[🎉UPD] Anime Dice]](v15.2/scriptblox_Anime-Dice-NessHub-233700_67cfe89794081e7e.lua) |
 | 2026-12-20T08:50:45Z | v15.2 | scriptblox | 2300482 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_0286abd51e687573.lua) |
 | 2026-12-20T08:36:41Z | v15.2 | scriptblox | 2259175 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_0caf490043efb9f1.lua) |
-| 2026-12-20T06:37:03Z | v15.2 | scriptblox | 1324918 | [Ln HUB \| AUTO WORLD BOSS - AUTO STORY - AUTO RAID+ SKIP ANIM [Anime Pixel Legen](v15.2/scriptblox_UPD3-Anime-Pixel-Legends-Ln-HUB-or-AUTO-WORLD-BOS_bcddfbc71c18b403.lua) |
