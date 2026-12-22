@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 59 |
-| v15.2 | 90 |
-| **Total** | **149** |
+| v15.2 | 91 |
+| **Total** | **150** |
 
-Updated: `2026-12-22T14:59:31Z`  
+Updated: `2026-12-22T17:02:30Z`  
 Collection cycles: `592`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-22T17:02:29Z | v15.2 | scriptblox | 7805954 | [SKIN CHANGER [[❄️ ] Prime Dash]](v15.2/scriptblox_Prime-Dash-SKIN-CHANGER-243855_22b252f243538941.lua) |
 | 2026-12-22T14:59:09Z | v15.2 | scriptblox | 7585 | [PROJECT REALM \| VISUAL INSTANT GEMS, INSTANT LEVEL & ITEM D [Anime Pixel Legend](v15.2/scriptblox_Anime-Pixel-Legends-PROJECT-REALM-or-VISUAL-INSTA_4dfafe3f5c34677f.lua) |
 | 2026-12-22T14:35:02Z | v15.2 | scriptblox | 2844318 | [vaporscripts.xyz keyless Silent Aim, Skinchanger much more [[🏆] RIVALS]](v15.2/scriptblox_RIVALS-VAPOR-no-key-SCRIPT-236630_bb4502d73765675d.lua) |
 | 2026-12-22T13:33:27Z | v15.2 | scriptblox | 666258 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.2/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_b3924ff72c9f1763.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `592`
 | 2026-12-20T21:46:16Z | v15.2 | scriptblox | 2354421 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_52304fa14d1c3911.lua) |
 | 2026-12-20T15:13:18Z | v15.2 | rscripts | 243899 | [Toilet Master Tower Defense \| KEYLESS](v15.2/rscripts_toilet-master-tower-defense-or-keyless-OVRr_a339f57027d34c64.lua) |
 | 2026-12-20T15:02:46Z | v15.2 | scriptblox | 702171 | [NessHub TK [[🎉UPD] Anime Dice]](v15.2/scriptblox_Anime-Dice-NessHub-233700_67cfe89794081e7e.lua) |
-| 2026-12-20T08:50:45Z | v15.2 | scriptblox | 2300482 | [Ln HUB \| AUTO RAID - AUTO BOSS - AUTO FARM - AUTO PVP [Shinobi Origins [UPDATE ](v15.2/scriptblox_Shinobi-Origins-RELEASE-Ln-HUB-or-AUTO-RAID-AUTO_0286abd51e687573.lua) |
