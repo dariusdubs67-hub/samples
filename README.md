@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 60 |
-| v15.2 | 97 |
-| **Total** | **157** |
+| v15.2 | 98 |
+| **Total** | **158** |
 
-Updated: `2026-12-24T14:01:23Z`  
+Updated: `2026-12-24T14:04:56Z`  
 Collection cycles: `594`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-24T14:04:53Z | v15.2 | rscripts | 1678033 | [Scarlet Hub \| The Strongest Battlegrounds \| Auto Everything](v15.2/rscripts_scarlet-hub-or-the-strongest-battlegrounds-or-auto_241b979624549786.lua) |
 | 2026-12-24T14:01:19Z | v15.1 | rscripts | 83600 | [[NO KEY] 100% AFK 🏰 AUTO DEPLOY, AUTO JOIN, AUTO CRATES](v15.1/rscripts_no-key-100percent-afk-auto-deploy-auto-join-auto-cr_a9a5789d45aeedd0.lua) |
 | 2026-12-23T15:26:10Z | v15.2 | scriptblox | 314326 | [AUTO INF MINEWEEPER SOLVER [INFINITE MINESWEEPER]](v15.2/scriptblox_INFINITE-MINESWEEPER-AUTO-INF-MINEWEEPER-SOLVER-2_9175de9cb1057760.lua) |
 | 2026-12-22T22:19:39Z | v15.2 | scriptblox | 359276 | [[OP]Kaitun \| Auto raid \| Autofarm \| Multihits \| Airfarm \| [Attack on Titan ](v15.2/scriptblox_Attack-on-Titan-Revolution-OPKaitun-or-Auto-raid_05bca605cca941b1.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `594`
 | 2026-12-22T14:59:09Z | v15.2 | scriptblox | 7585 | [PROJECT REALM \| VISUAL INSTANT GEMS, INSTANT LEVEL & ITEM D [Anime Pixel Legend](v15.2/scriptblox_Anime-Pixel-Legends-PROJECT-REALM-or-VISUAL-INSTA_4dfafe3f5c34677f.lua) |
 | 2026-12-22T14:35:02Z | v15.2 | scriptblox | 2844318 | [vaporscripts.xyz keyless Silent Aim, Skinchanger much more [[🏆] RIVALS]](v15.2/scriptblox_RIVALS-VAPOR-no-key-SCRIPT-236630_bb4502d73765675d.lua) |
 | 2026-12-22T13:33:27Z | v15.2 | scriptblox | 666258 | [The Vampire Legends (UNDETECTED) [[WOLF UPDATE 🐺] The Vampire Legends 2]](v15.2/scriptblox_The-Vampire-Legends-2-The-Vampire-Legends-_UNDETE_b3924ff72c9f1763.lua) |
-| 2026-12-22T13:31:43Z | v15.2 | scriptblox | 369839 | [[OP]Kaitun \| Auto raid \| Autofarm \| Multihits \| Airfarm \| [Attack on Titan ](v15.2/scriptblox_Attack-on-Titan-Revolution-OPKaitun-or-Auto-raid_28d2f90549c97480.lua) |
