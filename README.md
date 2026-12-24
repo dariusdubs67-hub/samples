@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 60 |
-| v15.2 | 99 |
-| **Total** | **159** |
+| v15.2 | 100 |
+| **Total** | **160** |
 
-Updated: `2026-12-24T14:11:51Z`  
+Updated: `2026-12-24T17:10:10Z`  
 Collection cycles: `594`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-24T17:09:59Z | v15.2 | rscripts | 320252 | [AutoPlayer, WordSuggestions](v15.2/rscripts_autoplayer-wordsuggestions-xIiH_2628ec16f475f77d.lua) |
 | 2026-12-24T14:11:49Z | v15.2 | rscripts | 3673006 | [Astra [KEYLESS] \| Auto Farm, Auto Quest, Bosses, Planters](v15.2/rscripts_astra-keyless-or-auto-farm-auto-quest-bosses-plante_a2e90538408f2dda.lua) |
 | 2026-12-24T14:04:53Z | v15.2 | rscripts | 1678033 | [Scarlet Hub \| The Strongest Battlegrounds \| Auto Everything](v15.2/rscripts_scarlet-hub-or-the-strongest-battlegrounds-or-auto_241b979624549786.lua) |
 | 2026-12-24T14:01:19Z | v15.1 | rscripts | 83600 | [[NO KEY] 100% AFK 🏰 AUTO DEPLOY, AUTO JOIN, AUTO CRATES](v15.1/rscripts_no-key-100percent-afk-auto-deploy-auto-join-auto-cr_a9a5789d45aeedd0.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `594`
 | 2026-12-22T17:35:55Z | v15.2 | rscripts | 10368085 | [Unbox a Factory \| Versus Airlines](v15.2/rscripts_unbox-a-factory-or-versus-airlines-gZTy_35073ac445920d3e.lua) |
 | 2026-12-22T17:02:29Z | v15.2 | scriptblox | 7805954 | [SKIN CHANGER [[❄️ ] Prime Dash]](v15.2/scriptblox_Prime-Dash-SKIN-CHANGER-243855_22b252f243538941.lua) |
 | 2026-12-22T14:59:09Z | v15.2 | scriptblox | 7585 | [PROJECT REALM \| VISUAL INSTANT GEMS, INSTANT LEVEL & ITEM D [Anime Pixel Legend](v15.2/scriptblox_Anime-Pixel-Legends-PROJECT-REALM-or-VISUAL-INSTA_4dfafe3f5c34677f.lua) |
-| 2026-12-22T14:35:02Z | v15.2 | scriptblox | 2844318 | [vaporscripts.xyz keyless Silent Aim, Skinchanger much more [[🏆] RIVALS]](v15.2/scriptblox_RIVALS-VAPOR-no-key-SCRIPT-236630_bb4502d73765675d.lua) |
