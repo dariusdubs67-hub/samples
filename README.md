@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 60 |
-| v15.2 | 101 |
-| **Total** | **161** |
+| v15.2 | 102 |
+| **Total** | **162** |
 
-Updated: `2026-12-25T06:10:42Z`  
-Collection cycles: `599`
+Updated: `2026-12-25T07:50:39Z`  
+Collection cycles: `601`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-25T07:50:39Z | v15.2 | rscripts | 2842508 | [Astra [KEYLESS] \| Auto Farm, Auto Quest, Bosses, Planters](v15.2/rscripts_astra-keyless-or-auto-farm-auto-quest-bosses-plante_f57211bca4258f14.lua) |
 | 2026-12-25T06:10:39Z | v15.2 | scriptblox | 913778 | [BRUTON HUB NO KEY [Brookhaven 🎁RP]](v15.2/scriptblox_Brookhaven-RP-BRUTON-HUB-227538_a6216690e38d40a9.lua) |
 | 2026-12-24T17:09:59Z | v15.2 | rscripts | 320252 | [AutoPlayer, WordSuggestions](v15.2/rscripts_autoplayer-wordsuggestions-xIiH_2628ec16f475f77d.lua) |
 | 2026-12-24T14:11:49Z | v15.2 | rscripts | 3673006 | [Astra [KEYLESS] \| Auto Farm, Auto Quest, Bosses, Planters](v15.2/rscripts_astra-keyless-or-auto-farm-auto-quest-bosses-plante_a2e90538408f2dda.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `599`
 | 2026-12-22T20:13:10Z | v15.2 | rscripts | 10322499 | [Tap Simulator REBORN \| Versus Airlines](v15.2/rscripts_tap-simulator-reborn-or-versus-airlines-LqJD_0479a986c7f42aa3.lua) |
 | 2026-12-22T18:14:42Z | v15.2 | scriptblox | 3527216 | [Astra [Bee Swarm Simulator]](v15.2/scriptblox_Bee-Swarm-Simulator-Astra-243406_bf37d187a6bc487e.lua) |
 | 2026-12-22T17:35:55Z | v15.2 | rscripts | 10368085 | [Unbox a Factory \| Versus Airlines](v15.2/rscripts_unbox-a-factory-or-versus-airlines-gZTy_35073ac445920d3e.lua) |
-| 2026-12-22T17:02:29Z | v15.2 | scriptblox | 7805954 | [SKIN CHANGER [[❄️ ] Prime Dash]](v15.2/scriptblox_Prime-Dash-SKIN-CHANGER-243855_22b252f243538941.lua) |
