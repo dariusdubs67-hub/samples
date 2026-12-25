@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 61 |
-| v15.2 | 106 |
-| **Total** | **167** |
+| v15.2 | 107 |
+| **Total** | **168** |
 
-Updated: `2026-12-25T18:13:48Z`  
+Updated: `2026-12-25T18:19:45Z`  
 Collection cycles: `609`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-25T18:19:43Z | v15.2 | rscripts | 2944625 | [Astra [KEYLESS] \| Auto Farm, Auto Quest, Bosses, Planters](v15.2/rscripts_astra-keyless-or-auto-farm-auto-quest-bosses-plante_e44d4891f6a45219.lua) |
 | 2026-12-25T18:13:48Z | v15.1 | rscripts | 78783 | [[NO KEY] 100% AFK 🏰 AUTO DEPLOY, AUTO JOIN, AUTO CRATES](v15.1/rscripts_no-key-100percent-afk-auto-deploy-auto-join-auto-cr_885475a4cf80d13b.lua) |
 | 2026-12-25T17:25:42Z | v15.2 | rscripts | 319823 | [OP Slient Aim and Trigger bot](v15.2/rscripts_op-slient-aim-and-trigger-bot-YOpk_ef4d47dbc8a23386.lua) |
 | 2026-12-25T12:37:23Z | v15.2 | rscripts | 2833847 | [Astra [KEYLESS] \| Auto Farm, Auto Quest, Bosses, Planters](v15.2/rscripts_astra-keyless-or-auto-farm-auto-quest-bosses-plante_640842ff9e6b4aaa.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `609`
 | 2026-12-24T14:11:49Z | v15.2 | rscripts | 3673006 | [Astra [KEYLESS] \| Auto Farm, Auto Quest, Bosses, Planters](v15.2/rscripts_astra-keyless-or-auto-farm-auto-quest-bosses-plante_a2e90538408f2dda.lua) |
 | 2026-12-24T14:04:53Z | v15.2 | rscripts | 1678033 | [Scarlet Hub \| The Strongest Battlegrounds \| Auto Everything](v15.2/rscripts_scarlet-hub-or-the-strongest-battlegrounds-or-auto_241b979624549786.lua) |
 | 2026-12-24T14:01:19Z | v15.1 | rscripts | 83600 | [[NO KEY] 100% AFK 🏰 AUTO DEPLOY, AUTO JOIN, AUTO CRATES](v15.1/rscripts_no-key-100percent-afk-auto-deploy-auto-join-auto-cr_a9a5789d45aeedd0.lua) |
-| 2026-12-23T15:26:10Z | v15.2 | scriptblox | 314326 | [AUTO INF MINEWEEPER SOLVER [INFINITE MINESWEEPER]](v15.2/scriptblox_INFINITE-MINESWEEPER-AUTO-INF-MINEWEEPER-SOLVER-2_9175de9cb1057760.lua) |
