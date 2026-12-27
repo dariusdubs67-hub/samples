@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 62 |
-| v15.2 | 111 |
-| **Total** | **173** |
+| v15.2 | 112 |
+| **Total** | **174** |
 
-Updated: `2026-12-26T22:37:57Z`  
-Collection cycles: `610`
+Updated: `2026-12-27T07:21:04Z`  
+Collection cycles: `615`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-27T07:21:04Z | v15.2 | rscripts | 307016 | [AutoPlayer, WordSuggestions](v15.2/rscripts_autoplayer-wordsuggestions-xIiH_346153c1f46fd1ec.lua) |
 | 2026-12-26T21:43:22Z | v15.2 | rscripts | 220413 | [Veneno Hub \| Autofarm Treasure Chest, Cash Register & Bank](v15.2/rscripts_veneno-hub-or-autofarm-treasure-chest-cash-register_fb1335bd5bd742da.lua) |
 | 2026-12-26T21:35:18Z | v15.2 | rscripts | 1163550 | [ReefHub \| TP Anywhere, Inf Stamina, Speed Boost, &  More!](v15.2/rscripts_reefhub-or-tp-anywhere-inf-stamina-speed-boost-and_680e33ce905bb5e9.lua) |
 | 2026-12-26T21:34:52Z | v15.1 | scriptblox | 50837 | [iDepHub - Came Back [❄️[DUELS] Murderers VS Sheriffs]](v15.1/scriptblox_DUELS-Murderers-VS-Sheriffs-iDepHub-Came-Back-244_821e938049a0368c.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `610`
 | 2026-12-25T12:37:23Z | v15.2 | rscripts | 2833847 | [Astra [KEYLESS] \| Auto Farm, Auto Quest, Bosses, Planters](v15.2/rscripts_astra-keyless-or-auto-farm-auto-quest-bosses-plante_640842ff9e6b4aaa.lua) |
 | 2026-12-25T09:18:37Z | v15.2 | rscripts | 312485 | [AutoPlayer, WordSuggestions](v15.2/rscripts_autoplayer-wordsuggestions-xIiH_2e88c89b81d6d832.lua) |
 | 2026-12-25T08:24:27Z | v15.2 | rscripts | 304052 | [OP Slient Aim and Trigger bot](v15.2/rscripts_op-slient-aim-and-trigger-bot-YOpk_ab294b9f30aaf5ab.lua) |
-| 2026-12-25T07:50:39Z | v15.2 | rscripts | 2842508 | [Astra [KEYLESS] \| Auto Farm, Auto Quest, Bosses, Planters](v15.2/rscripts_astra-keyless-or-auto-farm-auto-quest-bosses-plante_f57211bca4258f14.lua) |
