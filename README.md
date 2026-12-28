@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 67 |
+| v15.1 | 68 |
 | v15.2 | 116 |
-| **Total** | **183** |
+| **Total** | **184** |
 
-Updated: `2026-12-28T18:15:39Z`  
-Collection cycles: `623`
+Updated: `2026-12-28T19:08:43Z`  
+Collection cycles: `624`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-28T19:08:39Z | v15.1 | rscripts | 92455 | [[OP] AUTO ROLL 🎲 AUTO ATTACK, ABILITIES, PLAYER ESP \| FREE](v15.1/rscripts_op-auto-roll-auto-attack-abilities-player-esp-or-fr_10275c6b1206531c.lua) |
 | 2026-12-28T18:15:30Z | v15.2 | rscripts | 815569 | [ReefHub \| (KEYLESS) Punch Boost, Kick Boost, ESP, & More!](v15.2/rscripts_reefhub-or-keyless-punch-boost-kick-boost-esp-and-m_244a3091ccb8dad3.lua) |
 | 2026-12-28T17:38:44Z | v15.1 | rscripts | 92600 | [[OP] AUTO ROLL 🎲 AUTO ATTACK, ABILITIES, PLAYER ESP \| FREE](v15.1/rscripts_op-auto-roll-auto-attack-abilities-player-esp-or-fr_62527983d2fb6603.lua) |
 | 2026-12-28T16:44:53Z | v15.2 | rscripts | 405250 | [AUTO STORY \| INSTA KILL \| AUTO PARRY \| AUTO MISSIONS](v15.2/rscripts_auto-story-or-insta-kill-or-auto-parry-or-auto-miss_a5d0a4b68595d860.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `623`
 | 2026-12-27T10:03:07Z | v15.1 | scriptblox | 477648 | [THE REAL dropkick 2 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-THE-REAL-dropkick-2-245027_ad3c65b1ff2207cd.lua) |
 | 2026-12-27T07:21:04Z | v15.2 | rscripts | 307016 | [AutoPlayer, WordSuggestions](v15.2/rscripts_autoplayer-wordsuggestions-xIiH_346153c1f46fd1ec.lua) |
 | 2026-12-26T21:43:22Z | v15.2 | rscripts | 220413 | [Veneno Hub \| Autofarm Treasure Chest, Cash Register & Bank](v15.2/rscripts_veneno-hub-or-autofarm-treasure-chest-cash-register_fb1335bd5bd742da.lua) |
-| 2026-12-26T21:35:18Z | v15.2 | rscripts | 1163550 | [ReefHub \| TP Anywhere, Inf Stamina, Speed Boost, &  More!](v15.2/rscripts_reefhub-or-tp-anywhere-inf-stamina-speed-boost-and_680e33ce905bb5e9.lua) |
