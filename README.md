@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 68 |
+| v15.1 | 69 |
 | v15.2 | 117 |
-| **Total** | **185** |
+| **Total** | **186** |
 
-Updated: `2026-12-28T19:38:47Z`  
-Collection cycles: `624`
+Updated: `2026-12-28T22:40:41Z`  
+Collection cycles: `625`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-28T22:40:35Z | v15.1 | rscripts | 142073 | [[OP] AUTO ROLL 🎲 AUTO ATTACK, ABILITIES, PLAYER ESP \| FREE](v15.1/rscripts_op-auto-roll-auto-attack-abilities-player-esp-or-fr_f8cde4e94771cda5.lua) |
 | 2026-12-28T19:38:46Z | v15.2 | scriptblox | 921381 | [ReefHub \| Auto Toss, Auto Train, Auto 2x Luck, & Much More! [Throw An Egg Into ](v15.2/scriptblox_Throw-An-Egg-Into-Space-ReefHub-or-Auto-Toss-Auto_8176c794c6d3e070.lua) |
 | 2026-12-28T19:08:39Z | v15.1 | rscripts | 92455 | [[OP] AUTO ROLL 🎲 AUTO ATTACK, ABILITIES, PLAYER ESP \| FREE](v15.1/rscripts_op-auto-roll-auto-attack-abilities-player-esp-or-fr_10275c6b1206531c.lua) |
 | 2026-12-28T18:15:30Z | v15.2 | rscripts | 815569 | [ReefHub \| (KEYLESS) Punch Boost, Kick Boost, ESP, & More!](v15.2/rscripts_reefhub-or-keyless-punch-boost-kick-boost-esp-and-m_244a3091ccb8dad3.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `624`
 | 2026-12-27T22:56:31Z | v15.2 | rscripts | 649323 | [Scarlet Hub](v15.2/rscripts_scarlet-hub-L109_cb7372f84132d49a.lua) |
 | 2026-12-27T13:43:05Z | v15.1 | rscripts | 85734 | [[KEYLESS] OP AUTO FARM 🔥 AUTO BOSS, QUEST, KILL AURA, SPIN](v15.1/rscripts_keyless-op-auto-farm-auto-boss-quest-kill-aura-spin_db5844116d411f54.lua) |
 | 2026-12-27T10:03:07Z | v15.1 | scriptblox | 477648 | [THE REAL dropkick 2 [Universal Script 📌]](v15.1/scriptblox_Universal-Script-THE-REAL-dropkick-2-245027_ad3c65b1ff2207cd.lua) |
-| 2026-12-27T07:21:04Z | v15.2 | rscripts | 307016 | [AutoPlayer, WordSuggestions](v15.2/rscripts_autoplayer-wordsuggestions-xIiH_346153c1f46fd1ec.lua) |
