@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 66 |
+| v15.1 | 67 |
 | v15.2 | 115 |
-| **Total** | **181** |
+| **Total** | **182** |
 
-Updated: `2026-12-28T16:44:57Z`  
+Updated: `2026-12-28T17:38:45Z`  
 Collection cycles: `623`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-28T17:38:44Z | v15.1 | rscripts | 92600 | [[OP] AUTO ROLL 🎲 AUTO ATTACK, ABILITIES, PLAYER ESP \| FREE](v15.1/rscripts_op-auto-roll-auto-attack-abilities-player-esp-or-fr_62527983d2fb6603.lua) |
 | 2026-12-28T16:44:53Z | v15.2 | rscripts | 405250 | [AUTO STORY \| INSTA KILL \| AUTO PARRY \| AUTO MISSIONS](v15.2/rscripts_auto-story-or-insta-kill-or-auto-parry-or-auto-miss_a5d0a4b68595d860.lua) |
 | 2026-12-28T14:53:03Z | v15.2 | scriptblox | 285702 | [Voidware (Open Source) [99 Nights in the Forest 🔦]](v15.2/scriptblox_99-Nights-in-the-Forest-Voidware-Open-Source-2447_74b385fed9f854ee.lua) |
 | 2026-12-28T01:49:44Z | v15.1 | scriptblox | 88894 | [[FREE] INSTANT SNIPE AUTO SELL, AUTO TRAIN, ANIMAL ESP [Snipe For Animals]](v15.1/scriptblox_Snipe-For-Animals-FREE-INSTANT-SNIPE-AUTO-SELL-AU_fd49ba99940dc1df.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `623`
 | 2026-12-26T21:43:22Z | v15.2 | rscripts | 220413 | [Veneno Hub \| Autofarm Treasure Chest, Cash Register & Bank](v15.2/rscripts_veneno-hub-or-autofarm-treasure-chest-cash-register_fb1335bd5bd742da.lua) |
 | 2026-12-26T21:35:18Z | v15.2 | rscripts | 1163550 | [ReefHub \| TP Anywhere, Inf Stamina, Speed Boost, &  More!](v15.2/rscripts_reefhub-or-tp-anywhere-inf-stamina-speed-boost-and_680e33ce905bb5e9.lua) |
 | 2026-12-26T21:34:52Z | v15.1 | scriptblox | 50837 | [iDepHub - Came Back [❄️[DUELS] Murderers VS Sheriffs]](v15.1/scriptblox_DUELS-Murderers-VS-Sheriffs-iDepHub-Came-Back-244_821e938049a0368c.lua) |
-| 2026-12-26T21:32:22Z | v15.2 | scriptblox | 286768 | [Voidware (Open Source) [99 Nights in the Forest 🔦]](v15.2/scriptblox_99-Nights-in-the-Forest-Voidware-Open-Source-2447_ef9b148e1a1f2cd3.lua) |
