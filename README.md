@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 74 |
+| v15.1 | 75 |
 | v15.2 | 118 |
-| **Total** | **192** |
+| **Total** | **193** |
 
-Updated: `2026-12-29T16:36:02Z`  
-Collection cycles: `627`
+Updated: `2026-12-29T18:54:38Z`  
+Collection cycles: `629`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-29T18:54:38Z | v15.1 | rscripts | 145424 | [AUTO PLAY 🎴 SMART FIGHTS, FREE BUX, ALL CODES \| NO KEY](v15.1/rscripts_auto-play-smart-fights-free-bux-all-codes-or-no-key_6eff4f12c45cdd3a.lua) |
 | 2026-12-29T16:35:39Z | v15.2 | scriptblox | 274603 | [vaporscripts.xyz keyless Silent Aim, Skinchanger much more [RIVALS]](v15.2/scriptblox_RIVALS-VAPOR-no-key-SCRIPT-236630_4b5269374a8b5b4e.lua) |
 | 2026-12-29T14:14:11Z | v15.1 | rscripts | 130850 | [AUTO SNIPE 🎯 SEES RARES COMING, AUTO TRAIN, SELL \| NO KEY](v15.1/rscripts_auto-snipe-sees-rares-coming-auto-train-sell-or-no_dac97b5089a01a62.lua) |
 | 2026-12-29T02:17:04Z | v15.1 | rscripts | 131868 | [[OP] AUTO ROLL 🎲 AUTO ATTACK, ABILITIES, PLAYER ESP \| FREE](v15.1/rscripts_op-auto-roll-auto-attack-abilities-player-esp-or-fr_7867b043c49f56d8.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `627`
 | 2026-12-28T19:08:39Z | v15.1 | rscripts | 92455 | [[OP] AUTO ROLL 🎲 AUTO ATTACK, ABILITIES, PLAYER ESP \| FREE](v15.1/rscripts_op-auto-roll-auto-attack-abilities-player-esp-or-fr_10275c6b1206531c.lua) |
 | 2026-12-28T18:15:30Z | v15.2 | rscripts | 815569 | [ReefHub \| (KEYLESS) Punch Boost, Kick Boost, ESP, & More!](v15.2/rscripts_reefhub-or-keyless-punch-boost-kick-boost-esp-and-m_244a3091ccb8dad3.lua) |
 | 2026-12-28T17:38:44Z | v15.1 | rscripts | 92600 | [[OP] AUTO ROLL 🎲 AUTO ATTACK, ABILITIES, PLAYER ESP \| FREE](v15.1/rscripts_op-auto-roll-auto-attack-abilities-player-esp-or-fr_62527983d2fb6603.lua) |
-| 2026-12-28T16:44:53Z | v15.2 | rscripts | 405250 | [AUTO STORY \| INSTA KILL \| AUTO PARRY \| AUTO MISSIONS](v15.2/rscripts_auto-story-or-insta-kill-or-auto-parry-or-auto-miss_a5d0a4b68595d860.lua) |
