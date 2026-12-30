@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 79 |
+| v15.1 | 80 |
 | v15.2 | 121 |
-| **Total** | **200** |
+| **Total** | **201** |
 
-Updated: `2026-12-30T18:14:03Z`  
+Updated: `2026-12-30T20:00:16Z`  
 Collection cycles: `633`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-30T20:00:08Z | v15.1 | rscripts | 142142 | [AUTO SNIPE 🎯 SEES RARES COMING, AUTO TRAIN, SELL \| NO KEY](v15.1/rscripts_auto-snipe-sees-rares-coming-auto-train-sell-or-no_63924b420b01a5d1.lua) |
 | 2026-12-30T18:14:01Z | v15.1 | rscripts | 143784 | [AUTO STEAL PACKS 📦 AUTO RAID, DUNGEON, TRAITS & MORE](v15.1/rscripts_auto-steal-packs-auto-raid-dungeon-traits-and-more_79a6ef390a9f1b8e.lua) |
 | 2026-12-30T17:47:57Z | v15.1 | rscripts | 145547 | [AUTO SNIPE 🎯 SEES RARES COMING, AUTO TRAIN, SELL \| NO KEY](v15.1/rscripts_auto-snipe-sees-rares-coming-auto-train-sell-or-no_e184a10fdb894f5e.lua) |
 | 2026-12-30T16:37:54Z | v15.1 | rscripts | 139594 | [AUTO STEAL PACKS 📦 AUTO RAID, DUNGEON, TRAITS & MORE](v15.1/rscripts_auto-steal-packs-auto-raid-dungeon-traits-and-more_d23929e329c70640.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `633`
 | 2026-12-29T16:35:39Z | v15.2 | scriptblox | 274603 | [vaporscripts.xyz keyless Silent Aim, Skinchanger much more [RIVALS]](v15.2/scriptblox_RIVALS-VAPOR-no-key-SCRIPT-236630_4b5269374a8b5b4e.lua) |
 | 2026-12-29T14:14:11Z | v15.1 | rscripts | 130850 | [AUTO SNIPE 🎯 SEES RARES COMING, AUTO TRAIN, SELL \| NO KEY](v15.1/rscripts_auto-snipe-sees-rares-coming-auto-train-sell-or-no_dac97b5089a01a62.lua) |
 | 2026-12-29T02:17:04Z | v15.1 | rscripts | 131868 | [[OP] AUTO ROLL 🎲 AUTO ATTACK, ABILITIES, PLAYER ESP \| FREE](v15.1/rscripts_op-auto-roll-auto-attack-abilities-player-esp-or-fr_7867b043c49f56d8.lua) |
-| 2026-12-29T02:06:45Z | v15.1 | scriptblox | 140873 | [[FREE] INSTANT SNIPE AUTO SELL, AUTO TRAIN, ANIMAL ESP [Snipe For Animals]](v15.1/scriptblox_Snipe-For-Animals-FREE-INSTANT-SNIPE-AUTO-SELL-AU_9de311486595bae5.lua) |
