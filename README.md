@@ -6,17 +6,18 @@ are stored here. Duplicates are removed by SHA-256.
 
 | Version | Samples |
 | --- | ---: |
-| v15.1 | 76 |
+| v15.1 | 77 |
 | v15.2 | 121 |
-| **Total** | **197** |
+| **Total** | **198** |
 
-Updated: `2026-12-30T16:15:37Z`  
-Collection cycles: `632`
+Updated: `2026-12-30T16:38:20Z`  
+Collection cycles: `633`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-30T16:37:54Z | v15.1 | rscripts | 139594 | [AUTO STEAL PACKS 📦 AUTO RAID, DUNGEON, TRAITS & MORE](v15.1/rscripts_auto-steal-packs-auto-raid-dungeon-traits-and-more_d23929e329c70640.lua) |
 | 2026-12-30T16:15:35Z | v15.2 | rscripts | 322655 | [[KEYLESS] Autotime, dribble macros, mascots, and MORE](v15.2/rscripts_keyless-autotime-dribble-macros-mascots-and-more-Zs_f95610918f4da9b6.lua) |
 | 2026-12-30T13:16:46Z | v15.2 | scriptblox | 312570 | [AutoPlayer, StockFish, MoveSuggestions, Depth, 3000 ELO MAX [Chess Battle]](v15.2/scriptblox_Chess-Battle-AutoPlayer-StockFish-MoveSuggestions_4c8cb6e32040322d.lua) |
 | 2026-12-29T20:49:13Z | v15.1 | rscripts | 136677 | [SILENT AIM ⚽ AUTO SHOOT, AUTO TACKLE, SPEED & MORE \| FREE](v15.1/rscripts_silent-aim-auto-shoot-auto-tackle-speed-and-more-or_cf524375e39f98d0.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `632`
 | 2026-12-29T02:06:45Z | v15.1 | scriptblox | 140873 | [[FREE] INSTANT SNIPE AUTO SELL, AUTO TRAIN, ANIMAL ESP [Snipe For Animals]](v15.1/scriptblox_Snipe-For-Animals-FREE-INSTANT-SNIPE-AUTO-SELL-AU_9de311486595bae5.lua) |
 | 2026-12-29T01:14:21Z | v15.1 | scriptblox | 142611 | [[FREE] INSTANT SNIPE AUTO SELL, AUTO TRAIN, ANIMAL ESP [Snipe For Animals]](v15.1/scriptblox_Snipe-For-Animals-FREE-INSTANT-SNIPE-AUTO-SELL-AU_6118508af31f874e.lua) |
 | 2026-12-29T00:55:12Z | v15.1 | rscripts | 141952 | [[OP] AUTO ROLL 🎲 AUTO ATTACK, ABILITIES, PLAYER ESP \| FREE](v15.1/rscripts_op-auto-roll-auto-attack-abilities-player-esp-or-fr_88ad40af30b5f642.lua) |
-| 2026-12-28T22:40:35Z | v15.1 | rscripts | 142073 | [[OP] AUTO ROLL 🎲 AUTO ATTACK, ABILITIES, PLAYER ESP \| FREE](v15.1/rscripts_op-auto-roll-auto-attack-abilities-player-esp-or-fr_f8cde4e94771cda5.lua) |
