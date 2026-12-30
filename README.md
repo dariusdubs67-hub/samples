@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 80 |
-| v15.2 | 122 |
-| **Total** | **202** |
+| v15.2 | 123 |
+| **Total** | **203** |
 
-Updated: `2026-12-30T20:45:27Z`  
-Collection cycles: `633`
+Updated: `2026-12-30T21:35:31Z`  
+Collection cycles: `634`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-30T21:35:22Z | v15.2 | scriptblox | 317229 | [AutoPlayer, StockFish, MoveSuggestions, Depth, 3000 ELO MAX [Chess Battle]](v15.2/scriptblox_Chess-Battle-AutoPlayer-StockFish-MoveSuggestions_be3928a020217cbd.lua) |
 | 2026-12-30T20:45:23Z | v15.2 | rscripts | 345756 | [[KEYLESS] Infinite Nitro, No Death Wobble, Police ESP & More](v15.2/rscripts_keyless-infinite-nitro-no-death-wobble-police-esp-a_226993724024f9db.lua) |
 | 2026-12-30T20:00:08Z | v15.1 | rscripts | 142142 | [AUTO SNIPE 🎯 SEES RARES COMING, AUTO TRAIN, SELL \| NO KEY](v15.1/rscripts_auto-snipe-sees-rares-coming-auto-train-sell-or-no_63924b420b01a5d1.lua) |
 | 2026-12-30T18:14:01Z | v15.1 | rscripts | 143784 | [AUTO STEAL PACKS 📦 AUTO RAID, DUNGEON, TRAITS & MORE](v15.1/rscripts_auto-steal-packs-auto-raid-dungeon-traits-and-more_79a6ef390a9f1b8e.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `633`
 | 2026-12-29T20:40:53Z | v15.2 | scriptblox | 320517 | [AutoPlayer, StockFish, MoveSuggestions, Depth, 3000 ELO MAX [Chess Battle]](v15.2/scriptblox_Chess-Battle-AutoPlayer-StockFish-MoveSuggestions_a13bb597eba4cd4f.lua) |
 | 2026-12-29T18:54:38Z | v15.1 | rscripts | 145424 | [AUTO PLAY 🎴 SMART FIGHTS, FREE BUX, ALL CODES \| NO KEY](v15.1/rscripts_auto-play-smart-fights-free-bux-all-codes-or-no-key_6eff4f12c45cdd3a.lua) |
 | 2026-12-29T16:35:39Z | v15.2 | scriptblox | 274603 | [vaporscripts.xyz keyless Silent Aim, Skinchanger much more [RIVALS]](v15.2/scriptblox_RIVALS-VAPOR-no-key-SCRIPT-236630_4b5269374a8b5b4e.lua) |
-| 2026-12-29T14:14:11Z | v15.1 | rscripts | 130850 | [AUTO SNIPE 🎯 SEES RARES COMING, AUTO TRAIN, SELL \| NO KEY](v15.1/rscripts_auto-snipe-sees-rares-coming-auto-train-sell-or-no_dac97b5089a01a62.lua) |
