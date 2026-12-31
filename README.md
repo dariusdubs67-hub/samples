@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 81 |
-| v15.2 | 124 |
-| **Total** | **205** |
+| v15.2 | 125 |
+| **Total** | **206** |
 
-Updated: `2026-12-31T02:20:52Z`  
+Updated: `2026-12-31T02:26:43Z`  
 Collection cycles: `635`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2026-12-31T02:26:38Z | v15.2 | scriptblox | 533684 | [[OP]Kaitun \| Auto raid \| Autofarm \| Multihits \| Airfarm \| [❄️ Attack on Tit](v15.2/scriptblox_Attack-on-Titan-Revolution-OPKaitun-or-Auto-raid_47218a23cdd990fe.lua) |
 | 2026-12-31T02:20:43Z | v15.1 | rscripts | 141426 | [AUTO STEAL PACKS 📦 AUTO RAID, DUNGEON, TRAITS & MORE](v15.1/rscripts_auto-steal-packs-auto-raid-dungeon-traits-and-more_6ccd86e054c4c78c.lua) |
 | 2026-12-30T22:37:13Z | v15.2 | scriptblox | 685288 | [NessHub TK [[🎉UPD] Anime Dice]](v15.2/scriptblox_Anime-Dice-NessHub-233700_dd685b3f35dda74a.lua) |
 | 2026-12-30T21:35:22Z | v15.2 | scriptblox | 317229 | [AutoPlayer, StockFish, MoveSuggestions, Depth, 3000 ELO MAX [Chess Battle]](v15.2/scriptblox_Chess-Battle-AutoPlayer-StockFish-MoveSuggestions_be3928a020217cbd.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `635`
 | 2026-12-30T16:15:35Z | v15.2 | rscripts | 322655 | [[KEYLESS] Autotime, dribble macros, mascots, and MORE](v15.2/rscripts_keyless-autotime-dribble-macros-mascots-and-more-Zs_f95610918f4da9b6.lua) |
 | 2026-12-30T13:16:46Z | v15.2 | scriptblox | 312570 | [AutoPlayer, StockFish, MoveSuggestions, Depth, 3000 ELO MAX [Chess Battle]](v15.2/scriptblox_Chess-Battle-AutoPlayer-StockFish-MoveSuggestions_4c8cb6e32040322d.lua) |
 | 2026-12-29T20:49:13Z | v15.1 | rscripts | 136677 | [SILENT AIM ⚽ AUTO SHOOT, AUTO TACKLE, SPEED & MORE \| FREE](v15.1/rscripts_silent-aim-auto-shoot-auto-tackle-speed-and-more-or_cf524375e39f98d0.lua) |
-| 2026-12-29T20:40:53Z | v15.2 | scriptblox | 320517 | [AutoPlayer, StockFish, MoveSuggestions, Depth, 3000 ELO MAX [Chess Battle]](v15.2/scriptblox_Chess-Battle-AutoPlayer-StockFish-MoveSuggestions_a13bb597eba4cd4f.lua) |
