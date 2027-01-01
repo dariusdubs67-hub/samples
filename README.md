@@ -7,16 +7,17 @@ are stored here. Duplicates are removed by SHA-256.
 | Version | Samples |
 | --- | ---: |
 | v15.1 | 84 |
-| v15.2 | 127 |
-| **Total** | **211** |
+| v15.2 | 128 |
+| **Total** | **212** |
 
-Updated: `2027-01-01T17:18:33Z`  
-Collection cycles: `637`
+Updated: `2027-01-01T21:24:56Z`  
+Collection cycles: `639`
 
 ## Latest samples
 
 | Added | Version | Source | Size | File |
 | --- | --- | --- | ---: | --- |
+| 2027-01-01T21:24:56Z | v15.2 | rscripts | 282240 | [OP INSTANT KILL AUTO FARM ESP FREE FEATURES](v15.2/rscripts_op-instant-kill-auto-farm-esp-free-features-NoiI_338b2a3667940379.lua) |
 | 2027-01-01T16:54:41Z | v15.1 | rscripts | 145466 | [AUTO GREEN 🏀 AUTO PLAY, AUTO GUARD, AUTO MATCH & SPINS](v15.1/rscripts_auto-green-auto-play-auto-guard-auto-match-and-spin_5ffd2fae11a50aa6.lua) |
 | 2027-01-01T14:07:21Z | v15.2 | rscripts | 325177 | [The #1 Free TOH script autofarm](v15.2/rscripts_the-1-free-toh-script-autofarm-j6tP_faac450946f08093.lua) |
 | 2027-01-01T14:01:49Z | v15.1 | rscripts | 142542 | [AUTO GREEN 🏀 AUTO PLAY, AUTO GUARD, AUTO MATCH & SPINS](v15.1/rscripts_auto-green-auto-play-auto-guard-auto-match-and-spin_1b6d2015e98b82ec.lua) |
@@ -28,4 +29,3 @@ Collection cycles: `637`
 | 2026-12-30T21:35:22Z | v15.2 | scriptblox | 317229 | [AutoPlayer, StockFish, MoveSuggestions, Depth, 3000 ELO MAX [Chess Battle]](v15.2/scriptblox_Chess-Battle-AutoPlayer-StockFish-MoveSuggestions_be3928a020217cbd.lua) |
 | 2026-12-30T20:45:23Z | v15.2 | rscripts | 345756 | [[KEYLESS] Infinite Nitro, No Death Wobble, Police ESP & More](v15.2/rscripts_keyless-infinite-nitro-no-death-wobble-police-esp-a_226993724024f9db.lua) |
 | 2026-12-30T20:00:08Z | v15.1 | rscripts | 142142 | [AUTO SNIPE 🎯 SEES RARES COMING, AUTO TRAIN, SELL \| NO KEY](v15.1/rscripts_auto-snipe-sees-rares-coming-auto-train-sell-or-no_63924b420b01a5d1.lua) |
-| 2026-12-30T18:14:01Z | v15.1 | rscripts | 143784 | [AUTO STEAL PACKS 📦 AUTO RAID, DUNGEON, TRAITS & MORE](v15.1/rscripts_auto-steal-packs-auto-raid-dungeon-traits-and-more_79a6ef390a9f1b8e.lua) |
